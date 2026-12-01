@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:24:14Z",
+  "generatedAt": "2026-12-01T02:05:30Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,60 @@
   ],
   "coverage": [
     {
+      "title": "A reverse-hiring tech platform announced",
+      "summary": "A startup out of San Francisco has announced the launch of Wigiwork , a reverse-hiring marketplace for tech, AI, and fintech talent. Engineers set their price and stay anonymous; verified companies come to them. The platform covers 10 core fields and more than 100 specializations, from AI and LLM engineering to cloud, cybersecurity, and fintech, […] The post A reverse-hiring tech platform announced appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/a-reverse-hiring-tech-platform-announced/?utm_source=rss&utm_medium=rss&utm_campaign=a-reverse-hiring-tech-platform-announced",
+      "published": "2026-11-30T20:00:06Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Surviving the AI Agent Shift: Why Recruiting Infrastructure is the New Competitive Edge for Job Boards",
+      "summary": "As AI assistants like ChatGPT and autonomous agents begin stepping between job seekers and employers, traditional job boards face a critical question: if candidates no longer browse listings directly, how do job platforms stay visible, trusted, and profitable? In a recent episode of Job Board Talk, host Chris sat down with Martin Lenz, CEO of […] The post Surviving the AI Agent Shift: Why Recruiting Infrastructure is the New Competitive Edge for Job Boards appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/surviving-the-ai-agent-shift-why-recruiting-infrastructure-is-the-new-competitive-edge-for-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=surviving-the-ai-agent-shift-why-recruiting-infrastructure-is-the-new-competitive-edge-for-job-boards",
+      "published": "2026-11-30T18:40:51Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Joveo Launches Tandem to Empower “Vibe Recruiting”",
+      "summary": "I sat down with Jennifer Terry-Tharp from Joveo about their latest foray into agentic recruiting with the launch of Tandem. https://tandem.joveo.com/ Learn more about your ad choices. Visit megaphone.fm/adchoices The post Joveo Launches Tandem to Empower “Vibe Recruiting” appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/joveo-launches-tandem-to-empower-vibe-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=joveo-launches-tandem-to-empower-vibe-recruiting",
+      "published": "2026-11-30T15:50:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SAP SuccessFactors Webinar: Moving From Workforce Analytics to People Intelligence",
+      "summary": "Join experts from SAP SuccessFactors to explore the value of People Intelligence, understand the migration journey, and learn how to prepare your organization for the future of data-driven HR decision-making. The post SAP SuccessFactors Webinar: Moving From Workforce Analytics to People Intelligence appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-successfactors-webinar-moving-from-workforce-analytics-to-people-intelligence/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-webinar-moving-from-workforce-analytics-to-people-intelligence",
+      "published": "2026-11-30T13:27:23Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
       "title": "Archer Lands $10M, VensureHR Hiring Sales People",
       "summary": "This episode is sponsored by our friends at Talroo, looking of an alternative to Indeed, go to talroo.com and see how they can help you recruit FIRST UP On Dec 8th inchandler AZ and on the 15th in Dluth GA VensureHR is hoping an open house at its locations to hir e sales people Candidates […] The post Archer Lands $10M, VensureHR Hiring Sales People appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/archer-lands-10m-vensurehr-hiring-sales-people/?utm_source=rss&utm_medium=rss&utm_campaign=archer-lands-10m-vensurehr-hiring-sales-people",
@@ -297,71 +351,6 @@
       "region": "Global",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "New HR Tech from Landed, Wurk",
-      "summary": "LANDED, the AI hiring platform for frontline employers, today announced the launch of LANDED Offer and LANDED Onboarding, two new products that extend its platform to cover the full hiring journey, from sourcing candidates to getting new hires signed and ready for their first shift. Since the suite launched earlier this year, hundreds of thousands […] The post New HR Tech from Landed, Wurk appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/new-hr-tech-from-landed-wurk/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-landed-wurk",
-      "published": "2026-11-24T13:22:21Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "ADP Acquires ZenBusiness",
-      "summary": "ROSELAND, N.J. — HR and payroll giant ADP has acquired ZenBusiness, adding business formation and compliance capabilities to its small-business suite in a push to connect with founders from the moment they launch. Announced on November 19, 2026, the deal brings Austin-based ZenBusiness—which operates an AI-powered platform that has helped more than one million entrepreneurs […] The post ADP Acquires ZenBusiness appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/adp-acquires-zenbusiness-2/?utm_source=rss&utm_medium=rss&utm_campaign=adp-acquires-zenbusiness-2",
-      "published": "2026-11-24T13:21:59Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Adam Treitler – Beyond faster analysis: Connecting workforce insight to coordinated action",
-      "summary": "David and Adam discuss how AI is changing workforce analysis—from finding information in HR systems to identifying patterns and shaping possible responses. They emphasize that faster analysis is only a starting point: useful insights require people who understand the business, can validate what AI produces, and can coordinate across HR, The post Adam Treitler – Beyond faster analysis: Connecting workforce insight to coordinated action appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/adam-treitler-beyond-faster-analysis-connecting-workforce-insight-to-coordinated-action/?utm_source=rss&utm_medium=rss&utm_campaign=adam-treitler-beyond-faster-analysis-connecting-workforce-insight-to-coordinated-action",
-      "published": "2026-11-24T12:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI Note Takers For Recruiters – Worth it?",
-      "summary": "AI Note Takers for Recruiters: Worth It? What happens when recruiters stop taking notes and start listening? Sponsored by Bluedot Before I stepped away from day-to-day recruiting, I completed thousands of candidate screens. And I can tell you, there was one part of the job I absolutely hated. Writing the candidate sell sheet. It was […] The post AI Note Takers For Recruiters – Worth it? appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-note-takers-for-recruiters-worth-it/?utm_source=rss&utm_medium=rss&utm_campaign=ai-note-takers-for-recruiters-worth-it",
-      "published": "2026-11-23T19:22:44Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "What’s New in Rollie – November 23, 2026",
-      "summary": "A lot has shipped since our October release notes. This round makes your board’s search sharper, gives your team new ways to shape what job seekers see, and adds a new way to show how companies are connected. Job Board and Search The post What’s New in Rollie – November 23, 2026 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/whats-new-in-rollie-november-23-2026/?utm_source=rss&utm_medium=rss&utm_campaign=whats-new-in-rollie-november-23-2026",
-      "published": "2026-11-23T16:15:17Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
       ],
       "vendors": []
     }
