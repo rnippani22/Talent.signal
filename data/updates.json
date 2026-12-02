@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:05:30Z",
+  "generatedAt": "2026-12-02T02:31:59Z",
   "sourceCount": 2,
   "sourceTotal": 2,
   "itemCount": 16,
@@ -17,6 +17,125 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Former Trader Joe’s worker alleges sexual orientation bias after firing for kissing co-worker",
+      "summary": "The worker had a contentious workplace relationship with her ex-girlfriend — but also pointed to a heterosexual co-worker who engaged in similar conduct but was not fired.",
+      "url": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/",
+      "published": "2026-12-01T21:07:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI-Driven Growth and Strategic Portfolio Moves: Inside Recruit Holdings’ November 2026 Updates",
+      "summary": "November 2026 marked a pivotal month for Recruit Holdings (TSE: 6098), characterized by record-setting financial performance, deeper artificial intelligence integration across its hiring platforms, and a strategic streamlining of its domestic business portfolio. Across five major updates published in its newsroom since November 5, 2026, the Tokyo-based technology and HR giant outlined how its “Simplify […] The post AI-Driven Growth and Strategic Portfolio Moves: Inside Recruit Holdings’ November",
+      "url": "https://hrtechfeed.com/ai-driven-growth-and-strategic-portfolio-moves-inside-recruit-holdings-november-2026-updates/?utm_source=rss&utm_medium=rss&utm_campaign=ai-driven-growth-and-strategic-portfolio-moves-inside-recruit-holdings-november-2026-updates",
+      "published": "2026-12-01T19:47:05Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "From exec comp to AI, why community is key to HR innovation – HR Executive",
+      "summary": "From exec comp to AI, why community is key to HR innovation HR Executive The post From exec comp to AI, why community is key to HR innovation – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/from-exec-comp-to-ai-why-community-is-key-to-hr-innovation-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=from-exec-comp-to-ai-why-community-is-key-to-hr-innovation-hr-executive",
+      "published": "2026-12-01T17:40:36Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "New HR Tech from HappyDance",
+      "summary": "LONDON – Happydance, the AI-powered careers website platform, has announced a major upgrade to Conversational Navigation, bringing its vision of a truly conversational careers website closer than ever. Unlike traditional chatbots added to a careers website as a separate experience, Happydance’s conversational navigation is built directly into the platform. Candidates can naturally explore an employer’s […] The post New HR Tech from HappyDance appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/new-hr-tech-from-happydance/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-happydance",
+      "published": "2026-12-01T15:32:02Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Workers using AI say they feel like managers — without the training",
+      "summary": "Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said.",
+      "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+      "published": "2026-12-01T15:30:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Creating a Global Standard With Dayforce",
+      "summary": "A global apparel company was continuing to go through business changes amidst a phased implementation of Dayforce. The post Creating a Global Standard With Dayforce appeared first on HRchitect. Related Posts Implementing Dayforce as the Global Single Source of Truth Implementing Dayforce as the HCM Platform For the Americas The Ultimate Guide to Implementing Dayforce The post Creating a Global Standard With Dayforce appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/creating-a-global-standard-with-dayforce/?utm_source=rss&utm_medium=rss&utm_campaign=creating-a-global-standard-with-dayforce",
+      "published": "2026-12-01T15:22:55Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
+      "summary": "Recorded at the HR Technology Conference, David and John discuss AI’s place in HR, from hype and adoption pressure to governance, reliability and the limits of today’s data. They argue that organizations need to think critically, test systems thoroughly and understand who is accountable for AI-supported decisions. Key topics The post John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
+      "published": "2026-12-01T12:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Implementing Custom 30/360 Proration in SAP SuccessFactors Variable Pay Using ALCF",
+      "summary": "Introduction While SAP SuccessFactors Variable Pay provides standard proration functionality based on actual calendar days, some customers follow different business-specific methodologies for calculating bonus eligibility. In one of my recent Variable Pay implementations, the customer required a custom proration approach based on a 360-day year, where each month is considered to have 30 days, regardless […] The post Implementing Custom 30/360 Proration in SAP SuccessFactors Variable Pay Using AL",
+      "url": "https://hrtechfeed.com/implementing-custom-30-360-proration-in-sap-successfactors-variable-pay-using-alcf/?utm_source=rss&utm_medium=rss&utm_campaign=implementing-custom-30-360-proration-in-sap-successfactors-variable-pay-using-alcf",
+      "published": "2026-12-01T10:37:14Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "5 Ways HR Can Build Better Productivity by Paying Down Dignity Debt – HR Executive",
+      "summary": "5 Ways HR Can Build Better Productivity by Paying Down Dignity Debt HR Executive The post 5 Ways HR Can Build Better Productivity by Paying Down Dignity Debt – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/5-ways-hr-can-build-better-productivity-by-paying-down-dignity-debt-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=5-ways-hr-can-build-better-productivity-by-paying-down-dignity-debt-hr-executive",
+      "published": "2026-11-30T20:57:35Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
     {
       "title": "Ex-Walmart employee’s ‘run-of-the-mill’ workplace conflicts didn’t show bias, 6th Circuit says",
       "summary": "The case is one of a handful of decisions to wrangle with the limitations of the U.S. Supreme Court’s 2024 decision on harm standards under Title VII.",
@@ -83,34 +202,6 @@
       "vendors": []
     },
     {
-      "title": "Joveo Launches Tandem to Empower “Vibe Recruiting”",
-      "summary": "I sat down with Jennifer Terry-Tharp from Joveo about their latest foray into agentic recruiting with the launch of Tandem. https://tandem.joveo.com/ Learn more about your ad choices. Visit megaphone.fm/adchoices The post Joveo Launches Tandem to Empower “Vibe Recruiting” appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/joveo-launches-tandem-to-empower-vibe-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=joveo-launches-tandem-to-empower-vibe-recruiting",
-      "published": "2026-11-30T15:50:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP SuccessFactors Webinar: Moving From Workforce Analytics to People Intelligence",
-      "summary": "Join experts from SAP SuccessFactors to explore the value of People Intelligence, understand the migration journey, and learn how to prepare your organization for the future of data-driven HR decision-making. The post SAP SuccessFactors Webinar: Moving From Workforce Analytics to People Intelligence appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-successfactors-webinar-moving-from-workforce-analytics-to-people-intelligence/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-webinar-moving-from-workforce-analytics-to-people-intelligence",
-      "published": "2026-11-30T13:27:23Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
       "title": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience",
       "summary": "Disjointed benefits technology confuses employees and raises costs. Unified platforms offer clarity.",
       "url": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/",
@@ -131,103 +222,6 @@
       "source": "HR Dive",
       "sourceHome": "https://www.hrdive.com/",
       "region": "US",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Archer Lands $10M, VensureHR Hiring Sales People",
-      "summary": "This episode is sponsored by our friends at Talroo, looking of an alternative to Indeed, go to talroo.com and see how they can help you recruit FIRST UP On Dec 8th inchandler AZ and on the 15th in Dluth GA VensureHR is hoping an open house at its locations to hir e sales people Candidates […] The post Archer Lands $10M, VensureHR Hiring Sales People appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/archer-lands-10m-vensurehr-hiring-sales-people/?utm_source=rss&utm_medium=rss&utm_campaign=archer-lands-10m-vensurehr-hiring-sales-people",
-      "published": "2026-11-25T20:20:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "“Social Offloading” Is Turning Workplace Relationships Into a Game of Telephone",
-      "summary": "A manager needs to tell a direct report they’ve missed two deadlines in a row. Instead of drafting the message themselves, they ask a public, generic AI tool to write it for them, feeding it a rough summary of the situation and asking for something ‘firm but fair.’ The employee reads the message, and it […] The post “Social Offloading” Is Turning Workplace Relationships Into a Game of Telephone appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/social-offloading-is-turning-workplace-relationships-into-a-game-of-telephone/?utm_source=rss&utm_medium=rss&utm_campaign=social-offloading-is-turning-workplace-relationships-into-a-game-of-telephone",
-      "published": "2026-11-25T14:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Search and Match SAP SuccessFactors: Rank Candidates Faster",
-      "summary": "Seventy applicants. One requisition. And a list sorted by the date people clicked “apply.” The post Search and Match SAP SuccessFactors: Rank Candidates Faster appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/search-and-match-sap-successfactors-rank-candidates-faster/?utm_source=rss&utm_medium=rss&utm_campaign=search-and-match-sap-successfactors-rank-candidates-faster",
-      "published": "2026-11-25T13:45:13Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "2026 Talent Acquisition Trends: Job Applications Rising Faster than Employers Can React [Report]",
-      "summary": "Over the past two years, in our own hiring and in our work with client organizations, we’ve watched the same pattern play out again and again. Job postings pull in more applicants than ever, but a smaller share of them deserve a closer look. Earlier in 2026, we surveyed 998 talent acquisition leaders and 1,000 active […] The post 2026 Talent Acquisition Trends: Job Applications Rising Faster than Employers Can React [Report] appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2026-talent-acquisition-trends-job-applications-rising-faster-than-employers-can-react-report/?utm_source=rss&utm_medium=rss&utm_campaign=2026-talent-acquisition-trends-job-applications-rising-faster-than-employers-can-react-report",
-      "published": "2026-11-25T12:56:45Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP Enable Now – Adoption Sessions 2027 (Americas)",
-      "summary": "SAP Enable Now and WalkMe weekly Adoption Sessions series calendar for 2027 (Americas time zone). The post SAP Enable Now – Adoption Sessions 2027 (Americas) appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-enable-now-adoption-sessions-2027-americas/?utm_source=rss&utm_medium=rss&utm_campaign=sap-enable-now-adoption-sessions-2027-americas",
-      "published": "2026-11-24T20:52:55Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Adoption & buying"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "VensureHR Launches Major Hiring Push to Fill Over 400 Roles in AZ, GA",
-      "summary": "In an era when landing a job often means disappearing into the black hole of automated applicant tracking systems, HR technology leader VensureHR is taking a decidedly face-to-face approach to its next major expansion. On Tuesday, December 8, the company is throwing open the doors of its sprawling Chandler, Arizona headquarters—at 1475 S. Price Road—for […] The post VensureHR Launches Major Hiring Push to Fill Over 400 Roles in AZ, GA appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/vensurehr-launches-major-hiring-push-to-fill-over-400-roles-in-az-ga/?utm_source=rss&utm_medium=rss&utm_campaign=vensurehr-launches-major-hiring-push-to-fill-over-400-roles-in-az-ga",
-      "published": "2026-11-24T14:23:50Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "The More AI Does, the More Human Leadership Matters",
-      "summary": "AI isn’t shrinking human work. It’s fueling a renaissance of it, pushing people to become more human, not less. AI is taking over the loop, the repetitive, detailed work that used to build institutional knowledge. That leaves people to work above the loop: guiding AI, questioning its output and deciding how to use what it […] The post The More AI Does, the More Human Leadership Matters appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-more-ai-does-the-more-human-leadership-matters/?utm_source=rss&utm_medium=rss&utm_campaign=the-more-ai-does-the-more-human-leadership-matters",
-      "published": "2026-11-24T14:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
       "categories": [
         "AI & automation"
       ],
