@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T02:31:59Z",
+  "generatedAt": "2026-12-03T07:23:07Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 16,
+  "itemCount": 18,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,164 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
+      "summary": "Job seekers who moved internally received a median raise of $3,300, five times the median raise for those who changed employers, Careerminds said.",
+      "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/",
+      "published": "2026-12-02T19:57:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Candidate experience"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award",
+      "summary": "Customer voices matter! SAP SuccessFactors HCM has earned the 2027 TrustRadius Buyer’s Choice Award, reflecting the authentic experiences and confidence of our customers. In a competitive HCM landscape, this recognition highlights the value we deliver across product capabilities, value for price, and customer relationships. Discover what this recognition means and thank you to our customers […] The post SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award appeared first on HR Tech ",
+      "url": "https://hrtechfeed.com/sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award",
+      "published": "2026-12-02T17:07:55Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Toptal Launches AI-Powered Platform Staffing.com to Modernize Workforce Hiring",
+      "summary": "December 2, 2026 — Toptal, a global talent network best known for connecting companies with freelance professionals, announced the launch of Staffing.com, a new platform designed to integrate artificial intelligence into traditional workforce staffing. Powered by the company’s recently introduced Toptal AI division, the platform combines automated sourcing and screening tools with human recruitment oversight. […] The post Toptal Launches AI-Powered Platform Staffing.com to Modernize Workforce Hi",
+      "url": "https://hrtechfeed.com/toptal-launches-ai-powered-platform-staffing-com-to-modernize-workforce-hiring/?utm_source=rss&utm_medium=rss&utm_campaign=toptal-launches-ai-powered-platform-staffing-com-to-modernize-workforce-hiring",
+      "published": "2026-12-02T15:56:03Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Job seekers want to bring the law down on ghost jobs",
+      "summary": "Reacting to well-documented search fatigue, workers said employers should be required by law to affirm job posts are actually for an open position.",
+      "url": "https://www.hrdive.com/news/job-seekers-want-legal-right-real-ghost-jobs/876117/",
+      "published": "2026-12-02T15:40:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
+      "summary": "Recorded at the HR Technology Conference, David and John discuss AI’s place in HR, from hype and adoption pressure to governance, reliability and the limits of today’s data. They argue that organizations need to think critically, test systems thoroughly and understand who is accountable for AI-supported decisions. Key topics The post John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
+      "published": "2026-12-02T15:29:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Joveo Launches AI Sourcing",
+      "summary": "LONDON and MENLO PARK, Calif., — Joveo, the global leader in agentic recruiting, today launched AI Sourcing at Staffing Industry Analysts’ (SIA) Executive Forum Europe. AI Sourcing helps recruiters find the candidates that job ads miss. Recruiters describe who they need in a prompt, and AI Sourcing returns a ranked list of people they can […] The post Joveo Launches AI Sourcing appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/joveo-launches-ai-sourcing/?utm_source=rss&utm_medium=rss&utm_campaign=joveo-launches-ai-sourcing",
+      "published": "2026-12-02T14:37:48Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Recruitment Process Outsourcing (RPO): What It Is and How It Works",
+      "summary": "Recruitment process outsourcing (RPO) is a talent acquisition strategy in which an employer hands some or all of its recruiting process to an external provider. The RPO provider works as an extension of the internal HR team, using its own recruiters, technology and methods to source, screen and hire candidates under the employer’s brand. This […] The post Recruitment Process Outsourcing (RPO): What It Is and How It Works appeared first on PCRM. The post Recruitment Process Outsourcing (RPO): Wha",
+      "url": "https://hrtechfeed.com/recruitment-process-outsourcing-rpo-what-it-is-and-how-it-works/?utm_source=rss&utm_medium=rss&utm_campaign=recruitment-process-outsourcing-rpo-what-it-is-and-how-it-works",
+      "published": "2026-12-02T14:11:33Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Data Ownership in Recruiting Software: What to Ask Before You Buy",
+      "summary": "Data ownership in recruiting software means your organization keeps legal and practical control of the candidate data you collect: you can access it, export it, correct it, delete it and move it to another system on terms written into your contract. The vendor processes that data to run the service. It shouldn’t claim ownership of […] The post Data Ownership in Recruiting Software: What to Ask Before You Buy appeared first on PCRM. The post Data Ownership in Recruiting Software: What to Ask Befo",
+      "url": "https://hrtechfeed.com/data-ownership-in-recruiting-software-what-to-ask-before-you-buy/?utm_source=rss&utm_medium=rss&utm_campaign=data-ownership-in-recruiting-software-what-to-ask-before-you-buy",
+      "published": "2026-12-02T14:04:56Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "New Hire Onboarding Checklist: A 30-Day Success Program for Recruiting Agencies",
+      "summary": "A new hire onboarding checklist is a structured list of tasks, owners and deadlines that takes a new employee from signed offer to fully productive team member. For recruiting agencies, a 30-day program works well: it covers preboarding, the employee’s first day, the first week and the first month, with clear performance expectations and regular […] The post New Hire Onboarding Checklist: A 30-Day Success Program for Recruiting Agencies appeared first on PCRM. The post New Hire Onboarding Checkl",
+      "url": "https://hrtechfeed.com/new-hire-onboarding-checklist-a-30-day-success-program-for-recruiting-agencies/?utm_source=rss&utm_medium=rss&utm_campaign=new-hire-onboarding-checklist-a-30-day-success-program-for-recruiting-agencies",
+      "published": "2026-12-02T13:53:48Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Inside Rolework, a Network of 154 Niche Job Boards",
+      "summary": "Most people who launch a job board pick one niche and stick with it. Vincent Baus picked more than 150. He is the owner of Rolework, a network of niche job boards that each serve a single industry or occupation. I had the chance to talk with him about how he went from buying one […] The post Inside Rolework, a Network of 154 Niche Job Boards appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/inside-rolework-a-network-of-154-niche-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=inside-rolework-a-network-of-154-niche-job-boards",
+      "published": "2026-12-02T13:50:10Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "What do companies need from new hires now?",
+      "summary": "While critical thinking is highly valued, almost half of hiring managers said it was hard to find entry-level workers who excelled in that area.",
+      "url": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/",
+      "published": "2026-12-02T13:00:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "UK review ties £3,000 hiring grant with push to rebuild entry-level jobs – HR Executive",
+      "summary": "UK review ties £3,000 hiring grant with push to rebuild entry-level jobs HR Executive The post UK review ties £3,000 hiring grant with push to rebuild entry-level jobs – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/uk-review-ties-3000-hiring-grant-with-push-to-rebuild-entry-level-jobs-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=uk-review-ties-3000-hiring-grant-with-push-to-rebuild-entry-level-jobs-hr-executive",
+      "published": "2026-12-02T12:49:20Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
     {
       "title": "Former Trader Joe’s worker alleges sexual orientation bias after firing for kissing co-worker",
       "summary": "The worker had a contentious workplace relationship with her ex-girlfriend — but also pointed to a heterosexual co-worker who engaged in similar conduct but was not fired.",
@@ -57,19 +215,6 @@
       "vendors": []
     },
     {
-      "title": "New HR Tech from HappyDance",
-      "summary": "LONDON – Happydance, the AI-powered careers website platform, has announced a major upgrade to Conversational Navigation, bringing its vision of a truly conversational careers website closer than ever. Unlike traditional chatbots added to a careers website as a separate experience, Happydance’s conversational navigation is built directly into the platform. Candidates can naturally explore an employer’s […] The post New HR Tech from HappyDance appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/new-hr-tech-from-happydance/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-happydance",
-      "published": "2026-12-01T15:32:02Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
       "title": "Workers using AI say they feel like managers — without the training",
       "summary": "Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said.",
       "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
@@ -79,60 +224,6 @@
       "region": "US",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Creating a Global Standard With Dayforce",
-      "summary": "A global apparel company was continuing to go through business changes amidst a phased implementation of Dayforce. The post Creating a Global Standard With Dayforce appeared first on HRchitect. Related Posts Implementing Dayforce as the Global Single Source of Truth Implementing Dayforce as the HCM Platform For the Americas The Ultimate Guide to Implementing Dayforce The post Creating a Global Standard With Dayforce appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/creating-a-global-standard-with-dayforce/?utm_source=rss&utm_medium=rss&utm_campaign=creating-a-global-standard-with-dayforce",
-      "published": "2026-12-01T15:22:55Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "Recorded at the HR Technology Conference, David and John discuss AI’s place in HR, from hype and adoption pressure to governance, reliability and the limits of today’s data. They argue that organizations need to think critically, test systems thoroughly and understand who is accountable for AI-supported decisions. Key topics The post John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-01T12:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Implementing Custom 30/360 Proration in SAP SuccessFactors Variable Pay Using ALCF",
-      "summary": "Introduction While SAP SuccessFactors Variable Pay provides standard proration functionality based on actual calendar days, some customers follow different business-specific methodologies for calculating bonus eligibility. In one of my recent Variable Pay implementations, the customer required a custom proration approach based on a 360-day year, where each month is considered to have 30 days, regardless […] The post Implementing Custom 30/360 Proration in SAP SuccessFactors Variable Pay Using AL",
-      "url": "https://hrtechfeed.com/implementing-custom-30-360-proration-in-sap-successfactors-variable-pay-using-alcf/?utm_source=rss&utm_medium=rss&utm_campaign=implementing-custom-30-360-proration-in-sap-successfactors-variable-pay-using-alcf",
-      "published": "2026-12-01T10:37:14Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "5 Ways HR Can Build Better Productivity by Paying Down Dignity Debt – HR Executive",
-      "summary": "5 Ways HR Can Build Better Productivity by Paying Down Dignity Debt HR Executive The post 5 Ways HR Can Build Better Productivity by Paying Down Dignity Debt – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/5-ways-hr-can-build-better-productivity-by-paying-down-dignity-debt-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=5-ways-hr-can-build-better-productivity-by-paying-down-dignity-debt-hr-executive",
-      "published": "2026-11-30T20:57:35Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
       ],
       "vendors": []
     },
@@ -154,71 +245,6 @@
       "summary": "Entry-level workers are expected to make up a larger percentage of new hires in 2027 than they did in 2025, according to a study from ZipRecruiter.",
       "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
       "published": "2026-11-30T20:52:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "A reverse-hiring tech platform announced",
-      "summary": "A startup out of San Francisco has announced the launch of Wigiwork , a reverse-hiring marketplace for tech, AI, and fintech talent. Engineers set their price and stay anonymous; verified companies come to them. The platform covers 10 core fields and more than 100 specializations, from AI and LLM engineering to cloud, cybersecurity, and fintech, […] The post A reverse-hiring tech platform announced appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/a-reverse-hiring-tech-platform-announced/?utm_source=rss&utm_medium=rss&utm_campaign=a-reverse-hiring-tech-platform-announced",
-      "published": "2026-11-30T20:00:06Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Surviving the AI Agent Shift: Why Recruiting Infrastructure is the New Competitive Edge for Job Boards",
-      "summary": "As AI assistants like ChatGPT and autonomous agents begin stepping between job seekers and employers, traditional job boards face a critical question: if candidates no longer browse listings directly, how do job platforms stay visible, trusted, and profitable? In a recent episode of Job Board Talk, host Chris sat down with Martin Lenz, CEO of […] The post Surviving the AI Agent Shift: Why Recruiting Infrastructure is the New Competitive Edge for Job Boards appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/surviving-the-ai-agent-shift-why-recruiting-infrastructure-is-the-new-competitive-edge-for-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=surviving-the-ai-agent-shift-why-recruiting-infrastructure-is-the-new-competitive-edge-for-job-boards",
-      "published": "2026-11-30T18:40:51Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
-      "summary": "Pay history disclosures, voluntary or otherwise, can be a thorny compliance issue depending on the jurisdiction.",
-      "url": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/",
-      "published": "2026-11-30T17:57:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience",
-      "summary": "Disjointed benefits technology confuses employees and raises costs. Unified platforms offer clarity.",
-      "url": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/",
-      "published": "2026-11-30T10:00:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Candidate experience"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Employers are asking candidates about AI skills. The answers rarely count.",
-      "summary": "68% of HR leaders ask what candidates built with AI. Of those, 53% say it won't sway hiring or pay.",
-      "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/",
-      "published": "2026-11-30T10:00:00Z",
       "source": "HR Dive",
       "sourceHome": "https://www.hrdive.com/",
       "region": "US",
