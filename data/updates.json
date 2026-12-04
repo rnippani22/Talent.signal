@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T07:56:38Z",
+  "generatedAt": "2026-12-04T20:51:30Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 19,
+  "itemCount": 12,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,45 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+      "summary": "The “low hire, low fire” employment market is affecting tenure rates but that may not indicate job satisfaction, according to a new report.",
+      "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/",
+      "published": "2026-12-04T20:40:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Red Light, Yellow Light, Green Light: AI Hiring Is Headed for a Pileup",
+      "summary": "Happy Friday, Job Board Doctor friends! In April 2025, a guy named Michael Marshall applied for a job at Best Buy. Two weeks ago he sued the software that interviewed him. His argument: it’s a lie detector, and Massachusetts banned those in hiring in 1959. So today, let’s play a game from my The post Red Light, Yellow Light, Green Light: AI Hiring Is Headed for a Pileup appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/red-light-yellow-light-green-light-ai-hiring-is-headed-for-a-pileup/?utm_source=rss&utm_medium=rss&utm_campaign=red-light-yellow-light-green-light-ai-hiring-is-headed-for-a-pileup",
+      "published": "2026-12-04T14:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Which AI Can You Trust at Work? How HR Should Vet AI Tools for People Decisions",
+      "summary": "Which AI can you trust in the workplace? No public AI chatbot, like ChatGPT, Claude, or Gemini, is trustworthy for everything. How far you can trust one depends on the task, the data it touches, and who stays accountable for the result. The same chatbot that drafts a solid job post in 30 seconds has […] The post Which AI Can You Trust at Work? How HR Should Vet AI Tools for People Decisions appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/which-ai-can-you-trust-at-work-how-hr-should-vet-ai-tools-for-people-decisions/?utm_source=rss&utm_medium=rss&utm_campaign=which-ai-can-you-trust-at-work-how-hr-should-vet-ai-tools-for-people-decisions",
+      "published": "2026-12-04T14:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
     {
       "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
       "summary": "Oral and written comprehension and expression top the list, alongside the ability to recognize if something is likely to go wrong, according to an analysis of DOL data.",
@@ -133,138 +172,6 @@
       "region": "Global",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "David speaks with Priyanka about changes in the people analytics technology market and what HR teams may face in 2027. They discuss vendors scaling back consulting and implementation services, rising expectations for AI, and why advanced tools can’t deliver without sound data, clear governance and human accountability. Key topics The post Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-03T11:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
-      "summary": "Job seekers who moved internally received a median raise of $3,300, five times the median raise for those who changed employers, Careerminds said.",
-      "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/",
-      "published": "2026-12-02T19:57:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Candidate experience"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award",
-      "summary": "Customer voices matter! SAP SuccessFactors HCM has earned the 2027 TrustRadius Buyer’s Choice Award, reflecting the authentic experiences and confidence of our customers. In a competitive HCM landscape, this recognition highlights the value we deliver across product capabilities, value for price, and customer relationships. Discover what this recognition means and thank you to our customers […] The post SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award appeared first on HR Tech ",
-      "url": "https://hrtechfeed.com/sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award",
-      "published": "2026-12-02T17:07:55Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "Toptal Launches AI-Powered Platform Staffing.com to Modernize Workforce Hiring",
-      "summary": "December 2, 2026 — Toptal, a global talent network best known for connecting companies with freelance professionals, announced the launch of Staffing.com, a new platform designed to integrate artificial intelligence into traditional workforce staffing. Powered by the company’s recently introduced Toptal AI division, the platform combines automated sourcing and screening tools with human recruitment oversight. […] The post Toptal Launches AI-Powered Platform Staffing.com to Modernize Workforce Hi",
-      "url": "https://hrtechfeed.com/toptal-launches-ai-powered-platform-staffing-com-to-modernize-workforce-hiring/?utm_source=rss&utm_medium=rss&utm_campaign=toptal-launches-ai-powered-platform-staffing-com-to-modernize-workforce-hiring",
-      "published": "2026-12-02T15:56:03Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Job seekers want to bring the law down on ghost jobs",
-      "summary": "Reacting to well-documented search fatigue, workers said employers should be required by law to affirm job posts are actually for an open position.",
-      "url": "https://www.hrdive.com/news/job-seekers-want-legal-right-real-ghost-jobs/876117/",
-      "published": "2026-12-02T15:40:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "Recorded at the HR Technology Conference, David and John discuss AI’s place in HR, from hype and adoption pressure to governance, reliability and the limits of today’s data. They argue that organizations need to think critically, test systems thoroughly and understand who is accountable for AI-supported decisions. Key topics The post John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-02T15:29:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Joveo Launches AI Sourcing",
-      "summary": "LONDON and MENLO PARK, Calif., — Joveo, the global leader in agentic recruiting, today launched AI Sourcing at Staffing Industry Analysts’ (SIA) Executive Forum Europe. AI Sourcing helps recruiters find the candidates that job ads miss. Recruiters describe who they need in a prompt, and AI Sourcing returns a ranked list of people they can […] The post Joveo Launches AI Sourcing appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/joveo-launches-ai-sourcing/?utm_source=rss&utm_medium=rss&utm_campaign=joveo-launches-ai-sourcing",
-      "published": "2026-12-02T14:37:48Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Recruitment Process Outsourcing (RPO): What It Is and How It Works",
-      "summary": "Recruitment process outsourcing (RPO) is a talent acquisition strategy in which an employer hands some or all of its recruiting process to an external provider. The RPO provider works as an extension of the internal HR team, using its own recruiters, technology and methods to source, screen and hire candidates under the employer’s brand. This […] The post Recruitment Process Outsourcing (RPO): What It Is and How It Works appeared first on PCRM. The post Recruitment Process Outsourcing (RPO): Wha",
-      "url": "https://hrtechfeed.com/recruitment-process-outsourcing-rpo-what-it-is-and-how-it-works/?utm_source=rss&utm_medium=rss&utm_campaign=recruitment-process-outsourcing-rpo-what-it-is-and-how-it-works",
-      "published": "2026-12-02T14:11:33Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Data Ownership in Recruiting Software: What to Ask Before You Buy",
-      "summary": "Data ownership in recruiting software means your organization keeps legal and practical control of the candidate data you collect: you can access it, export it, correct it, delete it and move it to another system on terms written into your contract. The vendor processes that data to run the service. It shouldn’t claim ownership of […] The post Data Ownership in Recruiting Software: What to Ask Before You Buy appeared first on PCRM. The post Data Ownership in Recruiting Software: What to Ask Befo",
-      "url": "https://hrtechfeed.com/data-ownership-in-recruiting-software-what-to-ask-before-you-buy/?utm_source=rss&utm_medium=rss&utm_campaign=data-ownership-in-recruiting-software-what-to-ask-before-you-buy",
-      "published": "2026-12-02T14:04:56Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "What do companies need from new hires now?",
-      "summary": "While critical thinking is highly valued, almost half of hiring managers said it was hard to find entry-level workers who excelled in that area.",
-      "url": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/",
-      "published": "2026-12-02T13:00:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Talent acquisition"
       ],
       "vendors": []
     }

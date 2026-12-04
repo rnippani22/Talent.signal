@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:56:38Z",
+  "generatedAt": "2026-12-04T20:51:30Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,32 @@
   ],
   "coverage": [
     {
+      "title": "Red Light, Yellow Light, Green Light: AI Hiring Is Headed for a Pileup",
+      "summary": "Happy Friday, Job Board Doctor friends! In April 2025, a guy named Michael Marshall applied for a job at Best Buy. Two weeks ago he sued the software that interviewed him. His argument: it’s a lie detector, and Massachusetts banned those in hiring in 1959. So today, let’s play a game from my The post Red Light, Yellow Light, Green Light: AI Hiring Is Headed for a Pileup appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/red-light-yellow-light-green-light-ai-hiring-is-headed-for-a-pileup/?utm_source=rss&utm_medium=rss&utm_campaign=red-light-yellow-light-green-light-ai-hiring-is-headed-for-a-pileup",
+      "published": "2026-12-04T14:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Which AI Can You Trust at Work? How HR Should Vet AI Tools for People Decisions",
+      "summary": "Which AI can you trust in the workplace? No public AI chatbot, like ChatGPT, Claude, or Gemini, is trustworthy for everything. How far you can trust one depends on the task, the data it touches, and who stays accountable for the result. The same chatbot that drafts a solid job post in 30 seconds has […] The post Which AI Can You Trust at Work? How HR Should Vet AI Tools for People Decisions appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/which-ai-can-you-trust-at-work-how-hr-should-vet-ai-tools-for-people-decisions/?utm_source=rss&utm_medium=rss&utm_campaign=which-ai-can-you-trust-at-work-how-hr-should-vet-ai-tools-for-people-decisions",
+      "published": "2026-12-04T14:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
       "title": "Meet Mike Keys: The Person Who Moves Your Data Into PCRM",
       "summary": "Mike Keys is the migration specialist at PCRM. When a recruiting firm switches to PCRM, Mike takes the data out of their old system, maps it into PCRM, checks it record by record, and stays on after go-live to help the team settle in. We sat down with him to find out how a […] The post Meet Mike Keys: The Person Who Moves Your Data Into PCRM appeared first on PCRM. The post Meet Mike Keys: The Person Who Moves Your Data Into PCRM appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/meet-mike-keys-the-person-who-moves-your-data-into-pcrm/?utm_source=rss&utm_medium=rss&utm_campaign=meet-mike-keys-the-person-who-moves-your-data-into-pcrm",
@@ -280,73 +306,6 @@
       "region": "Global",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "David speaks with Priyanka about changes in the people analytics technology market and what HR teams may face in 2027. They discuss vendors scaling back consulting and implementation services, rising expectations for AI, and why advanced tools can’t deliver without sound data, clear governance and human accountability. Key topics The post Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-03T11:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award",
-      "summary": "Customer voices matter! SAP SuccessFactors HCM has earned the 2027 TrustRadius Buyer’s Choice Award, reflecting the authentic experiences and confidence of our customers. In a competitive HCM landscape, this recognition highlights the value we deliver across product capabilities, value for price, and customer relationships. Discover what this recognition means and thank you to our customers […] The post SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award appeared first on HR Tech ",
-      "url": "https://hrtechfeed.com/sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award",
-      "published": "2026-12-02T17:07:55Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "Recorded at the HR Technology Conference, David and John discuss AI’s place in HR, from hype and adoption pressure to governance, reliability and the limits of today’s data. They argue that organizations need to think critically, test systems thoroughly and understand who is accountable for AI-supported decisions. Key topics The post John Sumser – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=john-sumser-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-02T15:29:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Joveo Launches AI Sourcing",
-      "summary": "LONDON and MENLO PARK, Calif., — Joveo, the global leader in agentic recruiting, today launched AI Sourcing at Staffing Industry Analysts’ (SIA) Executive Forum Europe. AI Sourcing helps recruiters find the candidates that job ads miss. Recruiters describe who they need in a prompt, and AI Sourcing returns a ranked list of people they can […] The post Joveo Launches AI Sourcing appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/joveo-launches-ai-sourcing/?utm_source=rss&utm_medium=rss&utm_campaign=joveo-launches-ai-sourcing",
-      "published": "2026-12-02T14:37:48Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Data Ownership in Recruiting Software: What to Ask Before You Buy",
-      "summary": "Data ownership in recruiting software means your organization keeps legal and practical control of the candidate data you collect: you can access it, export it, correct it, delete it and move it to another system on terms written into your contract. The vendor processes that data to run the service. It shouldn’t claim ownership of […] The post Data Ownership in Recruiting Software: What to Ask Before You Buy appeared first on PCRM. The post Data Ownership in Recruiting Software: What to Ask Befo",
-      "url": "https://hrtechfeed.com/data-ownership-in-recruiting-software-what-to-ask-before-you-buy/?utm_source=rss&utm_medium=rss&utm_campaign=data-ownership-in-recruiting-software-what-to-ask-before-you-buy",
-      "published": "2026-12-02T14:04:56Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
       ],
       "vendors": []
     }
