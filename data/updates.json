@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T07:23:07Z",
+  "generatedAt": "2026-12-04T07:56:38Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 18,
+  "itemCount": 19,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,138 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
+      "summary": "Oral and written comprehension and expression top the list, alongside the ability to recognize if something is likely to go wrong, according to an analysis of DOL data.",
+      "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
+      "published": "2026-12-03T21:02:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Bot and Paid For: The Dark Side of Agentic Recruiting",
+      "summary": "AWS Greenlight highlights the need to govern autonomous AI agents, especially in sensitive HR, payroll, finance, and access-management workflows. As agentic technology scales, it may empower organized employment fraud as readily as legitimate recruiting. Employers must distinguish candidate misrepresentation from coordinated fraud and agent vulnerabilities, while securing integrations and establishing trust in recruiting software itself. The post Bot and Paid For: The Dark Side of Agentic Recrui",
+      "url": "https://hrtechfeed.com/bot-and-paid-for-the-dark-side-of-agentic-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=bot-and-paid-for-the-dark-side-of-agentic-recruiting",
+      "published": "2026-12-03T16:24:45Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Meet Mike Keys: The Person Who Moves Your Data Into PCRM",
+      "summary": "Mike Keys is the migration specialist at PCRM. When a recruiting firm switches to PCRM, Mike takes the data out of their old system, maps it into PCRM, checks it record by record, and stays on after go-live to help the team settle in. We sat down with him to find out how a […] The post Meet Mike Keys: The Person Who Moves Your Data Into PCRM appeared first on PCRM. The post Meet Mike Keys: The Person Who Moves Your Data Into PCRM appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/meet-mike-keys-the-person-who-moves-your-data-into-pcrm/?utm_source=rss&utm_medium=rss&utm_campaign=meet-mike-keys-the-person-who-moves-your-data-into-pcrm",
+      "published": "2026-12-03T16:20:41Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "New HR Tech from HireClix, Yardstik",
+      "summary": "HireClix, a leading recruitment marketing services company, today announced a significant enhancement to its Career Site platform in the form of its new Verified Apply solution. The solution is a one-second human check that filters out automated noise, protecting candidate quality and saving on recruiter time, while keeping the candidate experience fast, familiar and welcoming […] The post New HR Tech from HireClix, Yardstik appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/new-hr-tech-from-hireclix-yardstik/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-hireclix-yardstik",
+      "published": "2026-12-03T15:23:03Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Candidate experience"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Wigiwork Launches Reverse Hiring Tech marketplace",
+      "summary": "Toptal, a global talent network best known for connecting companies with freelance professionals, announced the launch of Staffing.com, a new platform designed to integrate artificial intelligence into traditional workforce staffing. Powered by the company’s recently introduced Toptal AI division, the platform combines automated sourcing and screening tools with human recruitment oversight. Rather than focusing solely […] The post Wigiwork Launches Reverse Hiring Tech marketplace appeared first ",
+      "url": "https://hrtechfeed.com/wigiwork-launches-reverse-hiring-tech-marketplace/?utm_source=rss&utm_medium=rss&utm_campaign=wigiwork-launches-reverse-hiring-tech-marketplace",
+      "published": "2026-12-03T15:20:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "How to Have Difficult Conversations With Employees (Including Bad News)",
+      "summary": "A difficult conversation is any talk where an employee is likely to hear something they’d rather not, from a performance concern to a denied raise. If you manage people, you probably already know what you need to say. In PI’s 2026 AI and People Leadership Report, which surveyed 399 managers and 208 CEOs and business […] The post How to Have Difficult Conversations With Employees (Including Bad News) appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/how-to-have-difficult-conversations-with-employees-including-bad-news/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-have-difficult-conversations-with-employees-including-bad-news",
+      "published": "2026-12-03T14:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "HR Tech Partnership News",
+      "summary": "Talroo, an AI-Powered Job Advertising Platform, today announced it has joined the ICIMS Partner Ecosystem as a Premier Partner and launched a new Verified integration with ICIMS, the Intelligent Hiring Platform that helps organizations accelerate recruiting, automate hiring workflows and improve candidate and hiring team experiences. The integration will enable mutual customers to connect Talroo […] The post HR Tech Partnership News appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/hr-tech-partnership-news-8/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-partnership-news-8",
+      "published": "2026-12-03T13:59:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": [
+        "iCIMS"
+      ]
+    },
+    {
+      "title": "New HR Tech from Hiring Branch, Sinecure Labs",
+      "summary": "HiringBranch, a leader in roleplay assessments, today launched Signature, combining live-generated candidate conversations with IO-verified scoring for frontline hiring. AI has sped up hiring but made quality signals scarce. This next-generation assessment technology gives frontline recruiters deep skill insights on each candidate in just three conversational exchanges. Beta customer data shows Signature is exceptionally consistent […] The post New HR Tech from Hiring Branch, Sinecure Labs appea",
+      "url": "https://hrtechfeed.com/new-hr-tech-from-hiring-branch-sinecure-labs/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-hiring-branch-sinecure-labs",
+      "published": "2026-12-03T13:57:31Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI and exit interviews: A missing link? – HR Executive",
+      "summary": "AI and exit interviews: A missing link? HR Executive The post AI and exit interviews: A missing link? – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-and-exit-interviews-a-missing-link-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-exit-interviews-a-missing-link-hr-executive",
+      "published": "2026-12-03T13:03:34Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
+      "summary": "David speaks with Priyanka about changes in the people analytics technology market and what HR teams may face in 2027. They discuss vendors scaling back consulting and implementation services, rising expectations for AI, and why advanced tools can’t deliver without sound data, clear governance and human accountability. Key topics The post Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
+      "published": "2026-12-03T11:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
     {
       "title": "Switching organizations for better pay may no longer work. That’s an opportunity for employers.",
       "summary": "Job seekers who moved internally received a median raise of $3,300, five times the median raise for those who changed employers, Careerminds said.",
@@ -124,32 +256,6 @@
       "vendors": []
     },
     {
-      "title": "New Hire Onboarding Checklist: A 30-Day Success Program for Recruiting Agencies",
-      "summary": "A new hire onboarding checklist is a structured list of tasks, owners and deadlines that takes a new employee from signed offer to fully productive team member. For recruiting agencies, a 30-day program works well: it covers preboarding, the employee’s first day, the first week and the first month, with clear performance expectations and regular […] The post New Hire Onboarding Checklist: A 30-Day Success Program for Recruiting Agencies appeared first on PCRM. The post New Hire Onboarding Checkl",
-      "url": "https://hrtechfeed.com/new-hire-onboarding-checklist-a-30-day-success-program-for-recruiting-agencies/?utm_source=rss&utm_medium=rss&utm_campaign=new-hire-onboarding-checklist-a-30-day-success-program-for-recruiting-agencies",
-      "published": "2026-12-02T13:53:48Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Inside Rolework, a Network of 154 Niche Job Boards",
-      "summary": "Most people who launch a job board pick one niche and stick with it. Vincent Baus picked more than 150. He is the owner of Rolework, a network of niche job boards that each serve a single industry or occupation. I had the chance to talk with him about how he went from buying one […] The post Inside Rolework, a Network of 154 Niche Job Boards appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/inside-rolework-a-network-of-154-niche-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=inside-rolework-a-network-of-154-niche-job-boards",
-      "published": "2026-12-02T13:50:10Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
       "title": "What do companies need from new hires now?",
       "summary": "While critical thinking is highly valued, almost half of hiring managers said it was hard to find entry-level workers who excelled in that area.",
       "url": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/",
@@ -159,97 +265,6 @@
       "region": "US",
       "categories": [
         "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "UK review ties £3,000 hiring grant with push to rebuild entry-level jobs – HR Executive",
-      "summary": "UK review ties £3,000 hiring grant with push to rebuild entry-level jobs HR Executive The post UK review ties £3,000 hiring grant with push to rebuild entry-level jobs – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/uk-review-ties-3000-hiring-grant-with-push-to-rebuild-entry-level-jobs-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=uk-review-ties-3000-hiring-grant-with-push-to-rebuild-entry-level-jobs-hr-executive",
-      "published": "2026-12-02T12:49:20Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Former Trader Joe’s worker alleges sexual orientation bias after firing for kissing co-worker",
-      "summary": "The worker had a contentious workplace relationship with her ex-girlfriend — but also pointed to a heterosexual co-worker who engaged in similar conduct but was not fired.",
-      "url": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/",
-      "published": "2026-12-01T21:07:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI-Driven Growth and Strategic Portfolio Moves: Inside Recruit Holdings’ November 2026 Updates",
-      "summary": "November 2026 marked a pivotal month for Recruit Holdings (TSE: 6098), characterized by record-setting financial performance, deeper artificial intelligence integration across its hiring platforms, and a strategic streamlining of its domestic business portfolio. Across five major updates published in its newsroom since November 5, 2026, the Tokyo-based technology and HR giant outlined how its “Simplify […] The post AI-Driven Growth and Strategic Portfolio Moves: Inside Recruit Holdings’ November",
-      "url": "https://hrtechfeed.com/ai-driven-growth-and-strategic-portfolio-moves-inside-recruit-holdings-november-2026-updates/?utm_source=rss&utm_medium=rss&utm_campaign=ai-driven-growth-and-strategic-portfolio-moves-inside-recruit-holdings-november-2026-updates",
-      "published": "2026-12-01T19:47:05Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "From exec comp to AI, why community is key to HR innovation – HR Executive",
-      "summary": "From exec comp to AI, why community is key to HR innovation HR Executive The post From exec comp to AI, why community is key to HR innovation – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/from-exec-comp-to-ai-why-community-is-key-to-hr-innovation-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=from-exec-comp-to-ai-why-community-is-key-to-hr-innovation-hr-executive",
-      "published": "2026-12-01T17:40:36Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Workers using AI say they feel like managers — without the training",
-      "summary": "Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said.",
-      "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
-      "published": "2026-12-01T15:30:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Ex-Walmart employee’s ‘run-of-the-mill’ workplace conflicts didn’t show bias, 6th Circuit says",
-      "summary": "The case is one of a handful of decisions to wrangle with the limitations of the U.S. Supreme Court’s 2024 decision on harm standards under Title VII.",
-      "url": "https://www.hrdive.com/news/walmart-employee-run-of-the-mill-workplace-conflicts-didnt-show-bias/875904/",
-      "published": "2026-11-30T20:52:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "More employers say AI is driving, not reducing, job growth",
-      "summary": "Entry-level workers are expected to make up a larger percentage of new hires in 2027 than they did in 2025, according to a study from ZipRecruiter.",
-      "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
-      "published": "2026-11-30T20:52:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
       ],
       "vendors": []
     }

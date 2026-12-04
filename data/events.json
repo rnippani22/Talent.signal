@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:23:07Z",
+  "generatedAt": "2026-12-04T07:56:38Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,99 @@
   ],
   "coverage": [
     {
+      "title": "Meet Mike Keys: The Person Who Moves Your Data Into PCRM",
+      "summary": "Mike Keys is the migration specialist at PCRM. When a recruiting firm switches to PCRM, Mike takes the data out of their old system, maps it into PCRM, checks it record by record, and stays on after go-live to help the team settle in. We sat down with him to find out how a […] The post Meet Mike Keys: The Person Who Moves Your Data Into PCRM appeared first on PCRM. The post Meet Mike Keys: The Person Who Moves Your Data Into PCRM appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/meet-mike-keys-the-person-who-moves-your-data-into-pcrm/?utm_source=rss&utm_medium=rss&utm_campaign=meet-mike-keys-the-person-who-moves-your-data-into-pcrm",
+      "published": "2026-12-03T16:20:41Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "New HR Tech from HireClix, Yardstik",
+      "summary": "HireClix, a leading recruitment marketing services company, today announced a significant enhancement to its Career Site platform in the form of its new Verified Apply solution. The solution is a one-second human check that filters out automated noise, protecting candidate quality and saving on recruiter time, while keeping the candidate experience fast, familiar and welcoming […] The post New HR Tech from HireClix, Yardstik appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/new-hr-tech-from-hireclix-yardstik/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-hireclix-yardstik",
+      "published": "2026-12-03T15:23:03Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Candidate experience"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "How to Have Difficult Conversations With Employees (Including Bad News)",
+      "summary": "A difficult conversation is any talk where an employee is likely to hear something they’d rather not, from a performance concern to a denied raise. If you manage people, you probably already know what you need to say. In PI’s 2026 AI and People Leadership Report, which surveyed 399 managers and 208 CEOs and business […] The post How to Have Difficult Conversations With Employees (Including Bad News) appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/how-to-have-difficult-conversations-with-employees-including-bad-news/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-have-difficult-conversations-with-employees-including-bad-news",
+      "published": "2026-12-03T14:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "HR Tech Partnership News",
+      "summary": "Talroo, an AI-Powered Job Advertising Platform, today announced it has joined the ICIMS Partner Ecosystem as a Premier Partner and launched a new Verified integration with ICIMS, the Intelligent Hiring Platform that helps organizations accelerate recruiting, automate hiring workflows and improve candidate and hiring team experiences. The integration will enable mutual customers to connect Talroo […] The post HR Tech Partnership News appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/hr-tech-partnership-news-8/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-partnership-news-8",
+      "published": "2026-12-03T13:59:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": [
+        "iCIMS"
+      ]
+    },
+    {
+      "title": "New HR Tech from Hiring Branch, Sinecure Labs",
+      "summary": "HiringBranch, a leader in roleplay assessments, today launched Signature, combining live-generated candidate conversations with IO-verified scoring for frontline hiring. AI has sped up hiring but made quality signals scarce. This next-generation assessment technology gives frontline recruiters deep skill insights on each candidate in just three conversational exchanges. Beta customer data shows Signature is exceptionally consistent […] The post New HR Tech from Hiring Branch, Sinecure Labs appea",
+      "url": "https://hrtechfeed.com/new-hr-tech-from-hiring-branch-sinecure-labs/?utm_source=rss&utm_medium=rss&utm_campaign=new-hr-tech-from-hiring-branch-sinecure-labs",
+      "published": "2026-12-03T13:57:31Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI and exit interviews: A missing link? – HR Executive",
+      "summary": "AI and exit interviews: A missing link? HR Executive The post AI and exit interviews: A missing link? – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-and-exit-interviews-a-missing-link-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-exit-interviews-a-missing-link-hr-executive",
+      "published": "2026-12-03T13:03:34Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
+      "summary": "David speaks with Priyanka about changes in the people analytics technology market and what HR teams may face in 2027. They discuss vendors scaling back consulting and implementation services, rising expectations for AI, and why advanced tools can’t deliver without sound data, clear governance and human accountability. Key topics The post Priyanka Mehrotra – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=priyanka-mehrotra-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
+      "published": "2026-12-03T11:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
       "title": "SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award",
       "summary": "Customer voices matter! SAP SuccessFactors HCM has earned the 2027 TrustRadius Buyer’s Choice Award, reflecting the authentic experiences and confidence of our customers. In a competitive HCM landscape, this recognition highlights the value we deliver across product capabilities, value for price, and customer relationships. Discover what this recognition means and thank you to our customers […] The post SAP SuccessFactors HCM Earns 2027 TrustRadius Buyer’s Choice Award appeared first on HR Tech ",
       "url": "https://hrtechfeed.com/sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-hcm-earns-2027-trustradius-buyers-choice-award",
@@ -254,45 +347,6 @@
       "region": "Global",
       "categories": [
         "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Inside Rolework, a Network of 154 Niche Job Boards",
-      "summary": "Most people who launch a job board pick one niche and stick with it. Vincent Baus picked more than 150. He is the owner of Rolework, a network of niche job boards that each serve a single industry or occupation. I had the chance to talk with him about how he went from buying one […] The post Inside Rolework, a Network of 154 Niche Job Boards appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/inside-rolework-a-network-of-154-niche-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=inside-rolework-a-network-of-154-niche-job-boards",
-      "published": "2026-12-02T13:50:10Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "UK review ties £3,000 hiring grant with push to rebuild entry-level jobs – HR Executive",
-      "summary": "UK review ties £3,000 hiring grant with push to rebuild entry-level jobs HR Executive The post UK review ties £3,000 hiring grant with push to rebuild entry-level jobs – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/uk-review-ties-3000-hiring-grant-with-push-to-rebuild-entry-level-jobs-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=uk-review-ties-3000-hiring-grant-with-push-to-rebuild-entry-level-jobs-hr-executive",
-      "published": "2026-12-02T12:49:20Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "From exec comp to AI, why community is key to HR innovation – HR Executive",
-      "summary": "From exec comp to AI, why community is key to HR innovation HR Executive The post From exec comp to AI, why community is key to HR innovation – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/from-exec-comp-to-ai-why-community-is-key-to-hr-innovation-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=from-exec-comp-to-ai-why-community-is-key-to-hr-innovation-hr-executive",
-      "published": "2026-12-01T17:40:36Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
       ],
       "vendors": []
     }
