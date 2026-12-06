@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T07:34:49Z",
+  "generatedAt": "2026-12-06T20:31:49Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 12,
+  "itemCount": 13,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,19 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Talentech acquires Jobylon",
+      "summary": "STOCKHOLM– Talentech today announced that it has acquired Jobylon, a recruitment platform built for employers that hire across brands and countries. The merger with Grade gave Talentech greater scale in the Nordics. With Jobylon, Talentech adds specialist enterprise capabilities and takes another step toward building a leading Northern-European HR technology company. Founded in Stockholm in 2010, Jobylon serves European […] The post Talentech acquires Jobylon appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/talentech-acquires-jobylon/?utm_source=rss&utm_medium=rss&utm_campaign=talentech-acquires-jobylon",
+      "published": "2026-12-06T15:02:32Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
     {
       "title": "Employees are staying at their jobs longer as hiring and quitting slow",
       "summary": "The “low hire, low fire” employment market is affecting tenure rates but that may not indicate job satisfaction, according to a new report.",
