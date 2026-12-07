@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T20:31:49Z",
+  "generatedAt": "2026-12-07T08:13:44Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 13,
+  "itemCount": 14,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,19 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "The New, Productivity-Led Economy: Jobs, Wages, GDP Growth, and More",
+      "summary": "There are thousands of economists and researchers trying to prove Dario Amodei and Elon Musk’s statements that AI will eliminate half or more of the jobs in the economy. Well, as we describe in our new book Superpowered, it’s not that simple. We’re actually creating Superjobs, and that’s good for all of us. Here’s … […] The post The New, Productivity-Led Economy: Jobs, Wages, GDP Growth, and More appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-new-productivity-led-economy-jobs-wages-gdp-growth-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=the-new-productivity-led-economy-jobs-wages-gdp-growth-and-more",
+      "published": "2026-12-06T21:09:16Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
     {
       "title": "Talentech acquires Jobylon",
       "summary": "STOCKHOLM– Talentech today announced that it has acquired Jobylon, a recruitment platform built for employers that hire across brands and countries. The merger with Grade gave Talentech greater scale in the Nordics. With Jobylon, Talentech adds specialist enterprise capabilities and takes another step toward building a leading Northern-European HR technology company. Founded in Stockholm in 2010, Jobylon serves European […] The post Talentech acquires Jobylon appeared first on HR Tech Feed .",
