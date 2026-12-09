@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T18:28:03Z",
+  "generatedAt": "2026-12-09T11:23:44Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 19,
+  "itemCount": 18,
   "sources": [
     {
       "name": "HR Dive",
@@ -124,9 +124,9 @@
       ]
     },
     {
-      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
-      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
-      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
+      "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
+      "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
+      "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
       "published": "2026-12-07T20:37:00Z",
       "source": "HR Dive",
       "sourceHome": "https://www.hrdive.com/",
@@ -137,9 +137,9 @@
       "vendors": []
     },
     {
-      "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
-      "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
-      "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
+      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
+      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
+      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
       "published": "2026-12-07T20:37:00Z",
       "source": "HR Dive",
       "sourceHome": "https://www.hrdive.com/",
@@ -239,21 +239,6 @@
         "AI & automation"
       ],
       "vendors": []
-    },
-    {
-      "title": "Oracle HCM Recruitment Automation: Built-In Rules vs. AI",
-      "summary": "To update recruitment automation in Oracle HCM, review your existing recruiting workflows, configure the automation Oracle Recruiting already offers, and add an integration where the built-in options fall short. Work in four moves: find the manual steps, prioritize resume parsing and candidate matching, check integration and security requirements, and test in a nonproduction environment before […] The post Oracle HCM Recruitment Automation: Built-In Rules vs. AI appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/oracle-hcm-recruitment-automation-built-in-rules-vs-ai-2/?utm_source=rss&utm_medium=rss&utm_campaign=oracle-hcm-recruitment-automation-built-in-rules-vs-ai-2",
-      "published": "2026-12-07T10:30:01Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": [
-        "Oracle"
-      ]
     },
     {
       "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
