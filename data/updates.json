@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T03:02:22Z",
+  "generatedAt": "2026-12-10T22:44:53Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 15,
+  "itemCount": 16,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,127 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "HR should expect capacity to dip as it implements AI, research says",
+      "summary": "“HR must first invest time to make time,” according to McLean & Co.",
+      "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
+      "published": "2026-12-10T21:38:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "The 2027 Lighthouse Tech Awards: What to Expect When They Open",
+      "summary": "Every year, the HR technology market gets louder and more crowded. New tools. New features. Bigger promises. More AI. For HR, talent, and learning leaders trying to make real decisions with real budgets, it can feel impossible to keep up. Six years ago, we launched the Lighthouse Tech Awards to highlight the HR and workforce […] The post The 2027 Lighthouse Tech Awards: What to Expect When They Open appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-2027-lighthouse-tech-awards-what-to-expect-when-they-open/?utm_source=rss&utm_medium=rss&utm_campaign=the-2027-lighthouse-tech-awards-what-to-expect-when-they-open",
+      "published": "2026-12-10T20:47:17Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SAP Enable Now – Adoption Sessions 2027 (Americas)",
+      "summary": "SAP Enable Now and WalkMe weekly Adoption Sessions series calendar for 2027 (Americas time zone). The post SAP Enable Now – Adoption Sessions 2027 (Americas) appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-enable-now-adoption-sessions-2027-americas/?utm_source=rss&utm_medium=rss&utm_campaign=sap-enable-now-adoption-sessions-2027-americas",
+      "published": "2026-12-10T17:59:35Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Adoption & buying"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Senate releases year-end health package",
+      "summary": "The Senate’s multi-trillion-dollar legislation includes a potpourri of reforms to price transparency, prior authorizations and more.",
+      "url": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/",
+      "published": "2026-12-10T16:34:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "radEmploy Gets $2 Million",
+      "summary": "Appcast, announced that Will Harrington has joined the company as chief growth officer. In this role, Harrington will lead Appcast’s growth strategy, bringing together sales, marketing and strategy to expand the company’s market position and help employers improve hiring outcomes across the hiring journey. Harrington brings 15 years of experience in technology, adtech and performance […] The post radEmploy Gets $2 Million appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/rademploy-gets-2-million/?utm_source=rss&utm_medium=rss&utm_campaign=rademploy-gets-2-million",
+      "published": "2026-12-10T16:20:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "LinkedIn’s Latest Creator Update: Native Formatting and Topic Feed Discovery",
+      "summary": "LinkedIn is rolling out a set of new posting, analytics, and discovery features aimed at attracting creators and keeping users publishing natively inside the app. Upcoming Composer & Analytics Updates According to LinkedIn Chief Product Officer Hari Srinivasan, users will see several new tools in the post composer over the coming weeks: Text Formatting: Native […] The post LinkedIn’s Latest Creator Update: Native Formatting and Topic Feed Discovery appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/linkedins-latest-creator-update-native-formatting-and-topic-feed-discovery/?utm_source=rss&utm_medium=rss&utm_campaign=linkedins-latest-creator-update-native-formatting-and-topic-feed-discovery",
+      "published": "2026-12-10T14:11:20Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Larry Durham – Growing at Scale with AI: What Your People Data Isn’t Telling You About Future Leaders",
+      "summary": "Artificial intelligence can make work faster and more efficient, but what happens to the experience people need to grow into future leaders when AI takes on routine, early-career tasks? On this episode of the HR Data Labs Podcast, host David Turetsky speaks with Larry Durham, president of St. Charles Consulting, The post Larry Durham – Growing at Scale with AI: What Your People Data Isn’t Telling You About Future Leaders appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/larry-durham-growing-at-scale-with-ai-what-your-people-data-isnt-telling-you-about-future-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=larry-durham-growing-at-scale-with-ai-what-your-people-data-isnt-telling-you-about-future-leaders",
+      "published": "2026-12-10T13:24:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI interviews, ‘sea of sameness’ and equity: 3 hiring predictions for 2027 – HR Executive",
+      "summary": "AI interviews, ‘sea of sameness’ and equity: 3 hiring predictions for 2027 HR Executive The post AI interviews, ‘sea of sameness’ and equity: 3 hiring predictions for 2027 – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-interviews-sea-of-sameness-and-equity-3-hiring-predictions-for-2027-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-interviews-sea-of-sameness-and-equity-3-hiring-predictions-for-2027-hr-executive",
+      "published": "2026-12-10T12:47:06Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA",
+      "summary": "We are excited to announce the 2H 2026 release updates for two SAP Best Practices solutions for Canada: SAP Best Practices for SAP SuccessFactors Employee Central Payroll, and SAP Best Practices for Payroll Control Center. Read on to discover the building blocks, key features, and business benefits included in this release. The post 2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-ca/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-ca",
+      "published": "2026-12-10T09:33:02Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
     {
       "title": "HCM Colombian: Social Security by Events",
       "summary": "¿Quieres leer este blog en español? ¡Accede a HCM Colombia: Seguridad Social por Eventos Introduction This blog is for SAP HCM customers running payroll in Colombia and aims to provide a general overview and technical guidance on the new Social Security by Events framework (SSE). Here you will find relevant information, released notes, and practical […] The post HCM Colombian: Social Security by Events appeared first on HR Tech Feed .",
@@ -109,110 +230,6 @@
       "region": "Global",
       "categories": [
         "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Employees report little support for learning even amid AI pressures",
-      "summary": "Only 16% of the more than 3,400 full-time workers surveyed said they received effective coaching from their manager, according to the Achievers Workforce Institute.",
-      "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
-      "published": "2026-12-08T16:16:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "radEmploy Raises $2 Million for Medical Imaging Workforce Platform",
-      "summary": "NEW YORK — radEmploy, Inc., an AI-powered workforce technology company dedicated exclusively to medical imaging, today announced $2 million in early funding from Lumina Foundation, a16z Speedrun, 43North, New York Ventures, and follow-on investor Esther Dyson. The investment will accelerate radEmploy’s national expansion as the company works to modernize how hospitals, health systems, and imaging […] The post radEmploy Raises $2 Million for Medical Imaging Workforce Platform appeared first on HR",
-      "url": "https://hrtechfeed.com/rademploy-raises-2-million-for-medical-imaging-workforce-platform/?utm_source=rss&utm_medium=rss&utm_campaign=rademploy-raises-2-million-for-medical-imaging-workforce-platform",
-      "published": "2026-12-08T14:12:17Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Appcast Appoints New Chief Growth Officer",
-      "summary": "LEBANON, N.H., — Appcast, a leading recruitment technology company empowering employers to make better hiring decisions and get stronger results, today announced that Will Harrington has joined the company as chief growth officer. In this role, Harrington will lead Appcast’s growth strategy, bringing together sales, marketing and strategy to expand the company’s market position and help employers […] The post Appcast Appoints New Chief Growth Officer appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/appcast-appoints-new-chief-growth-officer/?utm_source=rss&utm_medium=rss&utm_campaign=appcast-appoints-new-chief-growth-officer",
-      "published": "2026-12-08T14:00:51Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Survival of the smartest: Why HR must evolve in the age of AI agents – HR Executive",
-      "summary": "Survival of the smartest: Why HR must evolve in the age of AI agents HR Executive The post Survival of the smartest: Why HR must evolve in the age of AI agents – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/survival-of-the-smartest-why-hr-must-evolve-in-the-age-of-ai-agents-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=survival-of-the-smartest-why-hr-must-evolve-in-the-age-of-ai-agents-hr-executive",
-      "published": "2026-12-08T13:32:17Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "7 top AI myths CHROs are debunking – HR Executive",
-      "summary": "7 top AI myths CHROs are debunking HR Executive The post 7 top AI myths CHROs are debunking – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/7-top-ai-myths-chros-are-debunking-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=7-top-ai-myths-chros-are-debunking-hr-executive",
-      "published": "2026-12-08T12:32:12Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "From the Support Desk: What Happens When You Call PCRM",
-      "summary": "When you call PCRM support, a person who knows the product picks up, in under 30 seconds on average. They work through the problem with you, whether something has gone wrong or you want to know how to do something. Quite often the answer turns out to be a feature you already have. Below is […] The post From the Support Desk: What Happens When You Call PCRM appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/from-the-support-desk-what-happens-when-you-call-pcrm/?utm_source=rss&utm_medium=rss&utm_campaign=from-the-support-desk-what-happens-when-you-call-pcrm",
-      "published": "2026-12-08T12:17:46Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
-      "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
-      "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
-      "published": "2026-12-07T20:37:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
-      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
-      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
-      "published": "2026-12-07T20:37:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
       ],
       "vendors": []
     }
