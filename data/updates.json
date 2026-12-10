@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T11:23:44Z",
+  "generatedAt": "2026-12-10T03:02:22Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 18,
+  "itemCount": 15,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,101 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "HCM Colombian: Social Security by Events",
+      "summary": "¿Quieres leer este blog en español? ¡Accede a HCM Colombia: Seguridad Social por Eventos Introduction This blog is for SAP HCM customers running payroll in Colombia and aims to provide a general overview and technical guidance on the new Social Security by Events framework (SSE). Here you will find relevant information, released notes, and practical […] The post HCM Colombian: Social Security by Events appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/hcm-colombian-social-security-by-events/?utm_source=rss&utm_medium=rss&utm_campaign=hcm-colombian-social-security-by-events",
+      "published": "2026-12-09T20:24:39Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+      "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
+      "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
+      "published": "2026-12-09T19:02:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "The Top 10 Talent Acquisition Trends To Watch in 2027 (And Beyond)",
+      "summary": "The article forecasts five major talent acquisition trends for 2027: skilled trades will require executive-search tactics; Model Context Protocol will reshape HR software economics; “vibe coding” will create risky shadow technology; conversational AI will become a recruitment advertising channel; and entry-level hiring will rebound, requiring more intentional development. The post The Top 10 Talent Acquisition Trends To Watch in 2027 (And Beyond) appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-top-10-talent-acquisition-trends-to-watch-in-2027-and-beyond/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-10-talent-acquisition-trends-to-watch-in-2027-and-beyond",
+      "published": "2026-12-09T18:56:27Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "1H 2027 Compliance Updates for Onboarding",
+      "summary": "This article contains the list of expected Compliance-related updates for Onboarding. This blog is intended to be the “advance” notification for customers and partner implementers, so they are aware of the upcoming Compliance changes to our applications. We will endeavor to update this blog frequently as changes come in during the final weeks of 2026 […] The post 1H 2027 Compliance Updates for Onboarding appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/1h-2027-compliance-updates-for-onboarding/?utm_source=rss&utm_medium=rss&utm_campaign=1h-2027-compliance-updates-for-onboarding",
+      "published": "2026-12-09T16:21:20Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "2H 2026 Release: Key Resources",
+      "summary": "With the 2H 2026 release now in production, this is a quick reminder that a range of resources are available to help you explore the new capabilities and enhancements. Available resources include: SAP SuccessFactors Community Product Release & Roadmap Page: Access release resources and additional supporting content.Release Highlights Video: Get a quick overview of key […] The post 2H 2026 Release: Key Resources appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/2h-2026-release-key-resources/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-key-resources",
+      "published": "2026-12-09T14:12:48Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "What Happens in a 20 Minute PCRM Demo?",
+      "summary": "A PCRM demo is a 20 minute call built around the way your firm works. We ask a few questions about your desk, show you PCRM set up for that, talk through migration if you are switching, and give you a straight answer on price before the call ends. There is no slide deck. That […] The post What Happens in a 20 Minute PCRM Demo? appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/what-happens-in-a-20-minute-pcrm-demo/?utm_source=rss&utm_medium=rss&utm_campaign=what-happens-in-a-20-minute-pcrm-demo",
+      "published": "2026-12-09T14:10:03Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "The hidden cost of executive hiring indecision – HR Executive",
+      "summary": "The hidden cost of executive hiring indecision HR Executive The post The hidden cost of executive hiring indecision – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-hidden-cost-of-executive-hiring-indecision-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=the-hidden-cost-of-executive-hiring-indecision-hr-executive",
+      "published": "2026-12-09T13:26:25Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
     {
       "title": "Employees report little support for learning even amid AI pressures",
       "summary": "Only 16% of the more than 3,400 full-time workers surveyed said they received effective coaching from their manager, according to the Achievers Workforce Institute.",
@@ -96,34 +191,6 @@
       "vendors": []
     },
     {
-      "title": "Tracie Sponenberg – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "Host David Turetsky speaks with Tracie Sponenberg, a people-strategy consultant focused on frontline companies, about AI’s role in HR and the practical needs of frontline workers. Their conversation looks at how HR can cut through technology noise, choose tools around real problems, and keep people at the center. Tracie The post Tracie Sponenberg – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/tracie-sponenberg-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=tracie-sponenberg-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-08T12:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA",
-      "summary": "We are excited to announce the 2H 2026 release updates for two SAP Best Practices packages for Canada: SAP Best Practices for SAP SuccessFactors Employee Central Payroll, and SAP Best Practices for Payroll Control Center. Read on to discover the building blocks, key features, and business benefits included in this release. The post 2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-ca/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-ca",
-      "published": "2026-12-08T11:28:56Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
       "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
       "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
       "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
@@ -146,110 +213,6 @@
       "region": "US",
       "categories": [
         "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Why on-the-job training is more in vogue — for some industries",
-      "summary": "Open role descriptions advertising this type of training have more than doubled since 2018, according to Indeed Hiring Lab and the World Economic Forum.",
-      "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/",
-      "published": "2026-12-07T20:36:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Beyond the AI Hype: What Actually Drives Business Results? – HR Executive",
-      "summary": "Beyond the AI Hype: What Actually Drives Business Results? HR Executive The post Beyond the AI Hype: What Actually Drives Business Results? – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/beyond-the-ai-hype-what-actually-drives-business-results-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-ai-hype-what-actually-drives-business-results-hr-executive",
-      "published": "2026-12-07T17:29:42Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Stanford’s planned century-long AI study returns with new data on jobs and productivity – HR Executive",
-      "summary": "Stanford’s planned century-long AI study returns with new data on jobs and productivity HR Executive The post Stanford’s planned century-long AI study returns with new data on jobs and productivity – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/stanfords-planned-century-long-ai-study-returns-with-new-data-on-jobs-and-productivity-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=stanfords-planned-century-long-ai-study-returns-with-new-data-on-jobs-and-productivity-hr-executive",
-      "published": "2026-12-07T16:36:35Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Rolework Acquires JobBoardFinder to Expand Its Promotion Offer for Job Boards",
-      "summary": "PARIS, December 7, 2026 — Rolework, the operator of 154 niche job boards, today announced that it has acquired JobBoardFinder to expand its promotion offer for job boards. JobBoardFinder was created in France in 2014 to help recruiters find the right job board in any country. It started with a little more than 300 job […] The post Rolework Acquires JobBoardFinder to Expand Its Promotion Offer for Job Boards appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/rolework-acquires-jobboardfinder-to-expand-its-promotion-offer-for-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=rolework-acquires-jobboardfinder-to-expand-its-promotion-offer-for-job-boards",
-      "published": "2026-12-07T15:32:29Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Job Boards in the News",
-      "summary": "Blue Collar Recruits (BCR), a specialized employment platform built exclusively for the blue collar workforce, is expanding its capabilities to transform how skilled professionals find career opportunities and connect with employers nationwide. Designed with the blue collar job seeker in mind, Blue Collar Recruits goes beyond the traditional job board experience. The platform provides a […] The post Job Boards in the News appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/job-boards-in-the-news/?utm_source=rss&utm_medium=rss&utm_campaign=job-boards-in-the-news",
-      "published": "2026-12-07T15:04:06Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Candidate experience"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI layoffs surge in November as P&G targets thousands of roles – HR Executive",
-      "summary": "AI layoffs surge in November as P&G targets thousands of roles HR Executive The post AI layoffs surge in November as P&G targets thousands of roles – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-layoffs-surge-in-november-as-pg-targets-thousands-of-roles-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-layoffs-surge-in-november-as-pg-targets-thousands-of-roles-hr-executive",
-      "published": "2026-12-07T12:33:31Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The Future of Job Boards is Agent to Agent",
-      "summary": "Martin Lenz from Jobiqo stops by Job Board Talk to opine on the future of job search in a agentic era. Learn more about your ad choices. Visit megaphone.fm/adchoices The post The Future of Job Boards is Agent to Agent appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-future-of-job-boards-is-agent-to-agent/?utm_source=rss&utm_medium=rss&utm_campaign=the-future-of-job-boards-is-agent-to-agent",
-      "published": "2026-12-07T12:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
-      "summary": "Approximately 95% of HR professionals say employees use AI daily in roles where it was never part of the job.",
-      "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
-      "published": "2026-12-07T10:00:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
       ],
       "vendors": []
     }
