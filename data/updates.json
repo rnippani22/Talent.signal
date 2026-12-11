@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T22:44:53Z",
+  "generatedAt": "2026-12-11T15:07:36Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 16,
+  "itemCount": 15,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,86 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "The Robot Will Call You Now, and Other December News",
+      "summary": "Happy Friday, Job Board Doctor friends. It is mid-December, and my birthday week, which means the press release wire is buzzing before everyone logs off for the year. No big investigation this week. I went through the news stack instead and pulled five items worth your time: two on AI in hiring, three on where […] The post The Robot Will Call You Now, and Other December News appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-robot-will-call-you-now-and-other-december-news/?utm_source=rss&utm_medium=rss&utm_campaign=the-robot-will-call-you-now-and-other-december-news",
+      "published": "2026-12-11T12:33:27Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Cyberattacks disrupt unemployment systems, raising AI security concerns – HR Executive",
+      "summary": "Cyberattacks disrupt unemployment systems, raising AI security concerns HR Executive The post Cyberattacks disrupt unemployment systems, raising AI security concerns – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/cyberattacks-disrupt-unemployment-systems-raising-ai-security-concerns-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=cyberattacks-disrupt-unemployment-systems-raising-ai-security-concerns-hr-executive",
+      "published": "2026-12-11T12:32:29Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Candidates are walking away from jobs over missing details – HR Executive",
+      "summary": "Candidates are walking away from jobs over missing details HR Executive The post Candidates are walking away from jobs over missing details – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/candidates-are-walking-away-from-jobs-over-missing-details-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=candidates-are-walking-away-from-jobs-over-missing-details-hr-executive",
+      "published": "2026-12-11T12:02:20Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "How to Win Clients for a Recruitment Agency: A BD Playbook",
+      "summary": "Winning clients for a recruitment agency comes down to a repeatable sales motion: pick the companies you can serve well, watch for hiring signals, start a relevant conversation, follow up with something useful each time and track every step in your CRM. Do that every week, not in bursts, and new business stops depending […] The post How to Win Clients for a Recruitment Agency: A BD Playbook appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/how-to-win-clients-for-a-recruitment-agency-a-bd-playbook/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-win-clients-for-a-recruitment-agency-a-bd-playbook",
+      "published": "2026-12-11T10:20:32Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Meet Garrett Komyati: The Person Who Picks Up When You Call PCRM",
+      "summary": "Garrett Komyati is a Solutions Implementation Consultant at PCRM. He answers support calls and tickets, and he trains new customers on the software. If you’ve called PCRM for help, or sat in your first training session with us, there’s a good chance you’ve already spoken to him. We asked Garrett about the question new customers […] The post Meet Garrett Komyati: The Person Who Picks Up When You Call PCRM appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/meet-garrett-komyati-the-person-who-picks-up-when-you-call-pcrm/?utm_source=rss&utm_medium=rss&utm_campaign=meet-garrett-komyati-the-person-who-picks-up-when-you-call-pcrm",
+      "published": "2026-12-11T10:06:57Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SAP Enable Now and WalkMe Adoption Sessions 2027 (Americas)",
+      "summary": "SAP Enable Now and WalkMe weekly Adoption Sessions series calendar for 2027 (Americas time zone). The post SAP Enable Now and WalkMe Adoption Sessions 2027 (Americas) appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-enable-now-and-walkme-adoption-sessions-2027-americas/?utm_source=rss&utm_medium=rss&utm_campaign=sap-enable-now-and-walkme-adoption-sessions-2027-americas",
+      "published": "2026-12-10T22:31:43Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Adoption & buying"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
     {
       "title": "HR should expect capacity to dip as it implements AI, research says",
       "summary": "“HR must first invest time to make time,” according to McLean & Co.",
@@ -124,36 +204,6 @@
       "vendors": []
     },
     {
-      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA",
-      "summary": "We are excited to announce the 2H 2026 release updates for two SAP Best Practices solutions for Canada: SAP Best Practices for SAP SuccessFactors Employee Central Payroll, and SAP Best Practices for Payroll Control Center. Read on to discover the building blocks, key features, and business benefits included in this release. The post 2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for CA appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-ca/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-ca",
-      "published": "2026-12-10T09:33:02Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "HCM Colombian: Social Security by Events",
-      "summary": "¿Quieres leer este blog en español? ¡Accede a HCM Colombia: Seguridad Social por Eventos Introduction This blog is for SAP HCM customers running payroll in Colombia and aims to provide a general overview and technical guidance on the new Social Security by Events framework (SSE). Here you will find relevant information, released notes, and practical […] The post HCM Colombian: Social Security by Events appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/hcm-colombian-social-security-by-events/?utm_source=rss&utm_medium=rss&utm_campaign=hcm-colombian-social-security-by-events",
-      "published": "2026-12-09T20:24:39Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
       "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
       "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
       "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
@@ -163,73 +213,6 @@
       "region": "US",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The Top 10 Talent Acquisition Trends To Watch in 2027 (And Beyond)",
-      "summary": "The article forecasts five major talent acquisition trends for 2027: skilled trades will require executive-search tactics; Model Context Protocol will reshape HR software economics; “vibe coding” will create risky shadow technology; conversational AI will become a recruitment advertising channel; and entry-level hiring will rebound, requiring more intentional development. The post The Top 10 Talent Acquisition Trends To Watch in 2027 (And Beyond) appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-top-10-talent-acquisition-trends-to-watch-in-2027-and-beyond/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-10-talent-acquisition-trends-to-watch-in-2027-and-beyond",
-      "published": "2026-12-09T18:56:27Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "1H 2027 Compliance Updates for Onboarding",
-      "summary": "This article contains the list of expected Compliance-related updates for Onboarding. This blog is intended to be the “advance” notification for customers and partner implementers, so they are aware of the upcoming Compliance changes to our applications. We will endeavor to update this blog frequently as changes come in during the final weeks of 2026 […] The post 1H 2027 Compliance Updates for Onboarding appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/1h-2027-compliance-updates-for-onboarding/?utm_source=rss&utm_medium=rss&utm_campaign=1h-2027-compliance-updates-for-onboarding",
-      "published": "2026-12-09T16:21:20Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "2H 2026 Release: Key Resources",
-      "summary": "With the 2H 2026 release now in production, this is a quick reminder that a range of resources are available to help you explore the new capabilities and enhancements. Available resources include: SAP SuccessFactors Community Product Release & Roadmap Page: Access release resources and additional supporting content.Release Highlights Video: Get a quick overview of key […] The post 2H 2026 Release: Key Resources appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2h-2026-release-key-resources/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-key-resources",
-      "published": "2026-12-09T14:12:48Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "What Happens in a 20 Minute PCRM Demo?",
-      "summary": "A PCRM demo is a 20 minute call built around the way your firm works. We ask a few questions about your desk, show you PCRM set up for that, talk through migration if you are switching, and give you a straight answer on price before the call ends. There is no slide deck. That […] The post What Happens in a 20 Minute PCRM Demo? appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/what-happens-in-a-20-minute-pcrm-demo/?utm_source=rss&utm_medium=rss&utm_campaign=what-happens-in-a-20-minute-pcrm-demo",
-      "published": "2026-12-09T14:10:03Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The hidden cost of executive hiring indecision – HR Executive",
-      "summary": "The hidden cost of executive hiring indecision HR Executive The post The hidden cost of executive hiring indecision – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-hidden-cost-of-executive-hiring-indecision-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=the-hidden-cost-of-executive-hiring-indecision-hr-executive",
-      "published": "2026-12-09T13:26:25Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
       ],
       "vendors": []
     }
