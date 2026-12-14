@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T21:38:10Z",
+  "generatedAt": "2026-12-14T14:07:02Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 18,
+  "itemCount": 17,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,73 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "AI isn’t making you dumb, lazy AI use is – HR Executive",
+      "summary": "AI isn’t making you dumb, lazy AI use is HR Executive The post AI isn’t making you dumb, lazy AI use is – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-isnt-making-you-dumb-lazy-ai-use-is-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-isnt-making-you-dumb-lazy-ai-use-is-hr-executive",
+      "published": "2026-12-14T13:19:55Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Which US cities use AI the most? – HR Executive",
+      "summary": "Which US cities use AI the most? HR Executive The post Which US cities use AI the most? – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/which-us-cities-use-ai-the-most-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=which-us-cities-use-ai-the-most-hr-executive",
+      "published": "2026-12-14T12:14:22Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Kroger faces federal probe over foreign hiring after layoffs – HR Executive",
+      "summary": "Kroger faces federal probe over foreign hiring after layoffs HR Executive The post Kroger faces federal probe over foreign hiring after layoffs – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/kroger-faces-federal-probe-over-foreign-hiring-after-layoffs-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=kroger-faces-federal-probe-over-foreign-hiring-after-layoffs-hr-executive",
+      "published": "2026-12-14T12:04:35Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
+      "summary": "SAP SuccessFactors Role-Based Permissions (RBP) is a powerful access control model — but auditing it at scale is difficult. The native Admin Center UI lets you inspect individual roles, groups, and assignments one at a time. It works well for day-to-day administration. It fails completely for compliance and to evaluate changes across the time and between instances. Here’s […] The post SAP SuccessFactors RBP Permissions Check for Compliance appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-successfactors-rbp-permissions-check-for-compliance/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-rbp-permissions-check-for-compliance",
+      "published": "2026-12-14T10:39:05Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Surviving the 401(k) audit: How small businesses can overcome the compliance workload",
+      "summary": "Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.",
+      "url": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/",
+      "published": "2026-12-14T10:00:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
     {
       "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
       "summary": "The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, an objective that has met mixed legal success.",
@@ -92,19 +159,6 @@
       "region": "Global",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Candidates are walking away from jobs over missing details – HR Executive",
-      "summary": "Candidates are walking away from jobs over missing details HR Executive The post Candidates are walking away from jobs over missing details – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/candidates-are-walking-away-from-jobs-over-missing-details-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=candidates-are-walking-away-from-jobs-over-missing-details-hr-executive",
-      "published": "2026-12-11T12:02:20Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
       ],
       "vendors": []
     },
@@ -189,71 +243,6 @@
       "vendors": [
         "SAP"
       ]
-    },
-    {
-      "title": "Senate releases year-end health package",
-      "summary": "The Senate’s multi-trillion-dollar legislation includes a potpourri of reforms to price transparency, prior authorizations and more.",
-      "url": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/",
-      "published": "2026-12-10T16:34:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "radEmploy Gets $2 Million",
-      "summary": "Appcast, announced that Will Harrington has joined the company as chief growth officer. In this role, Harrington will lead Appcast’s growth strategy, bringing together sales, marketing and strategy to expand the company’s market position and help employers improve hiring outcomes across the hiring journey. Harrington brings 15 years of experience in technology, adtech and performance […] The post radEmploy Gets $2 Million appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/rademploy-gets-2-million/?utm_source=rss&utm_medium=rss&utm_campaign=rademploy-gets-2-million",
-      "published": "2026-12-10T16:20:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "LinkedIn’s Latest Creator Update: Native Formatting and Topic Feed Discovery",
-      "summary": "LinkedIn is rolling out a set of new posting, analytics, and discovery features aimed at attracting creators and keeping users publishing natively inside the app. Upcoming Composer & Analytics Updates According to LinkedIn Chief Product Officer Hari Srinivasan, users will see several new tools in the post composer over the coming weeks: Text Formatting: Native […] The post LinkedIn’s Latest Creator Update: Native Formatting and Topic Feed Discovery appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/linkedins-latest-creator-update-native-formatting-and-topic-feed-discovery/?utm_source=rss&utm_medium=rss&utm_campaign=linkedins-latest-creator-update-native-formatting-and-topic-feed-discovery",
-      "published": "2026-12-10T14:11:20Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Larry Durham – Growing at Scale with AI: What Your People Data Isn’t Telling You About Future Leaders",
-      "summary": "Artificial intelligence can make work faster and more efficient, but what happens to the experience people need to grow into future leaders when AI takes on routine, early-career tasks? On this episode of the HR Data Labs Podcast, host David Turetsky speaks with Larry Durham, president of St. Charles Consulting, The post Larry Durham – Growing at Scale with AI: What Your People Data Isn’t Telling You About Future Leaders appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/larry-durham-growing-at-scale-with-ai-what-your-people-data-isnt-telling-you-about-future-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=larry-durham-growing-at-scale-with-ai-what-your-people-data-isnt-telling-you-about-future-leaders",
-      "published": "2026-12-10T13:24:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
-      "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
-      "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
-      "published": "2026-12-09T19:02:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
     }
   ]
 }
