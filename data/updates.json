@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T14:07:02Z",
+  "generatedAt": "2026-12-15T13:56:52Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 17,
+  "itemCount": 19,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,179 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "HR Tech Partnership Roundup",
+      "summary": "Who’s partnering with who in the HR Technology world. HiringThing, a leading recruiting platform built for PEO and HR technology partnerships, today announced a new partnership with PRO Software, a comprehensive PEO management platform serving professional employer organizations across the country. The partnership integrates HiringThing’s modern ATS directly into the PRO Software ecosystem, giving PRO […] The post HR Tech Partnership Roundup appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/hr-tech-partnership-roundup-4/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-partnership-roundup-4",
+      "published": "2026-12-15T13:46:51Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Customer Spotlight – Inside the Eleos Foundation: A Conversation With Recruiter Kathy Nunnally Anemogiannis",
+      "summary": "The Eleos Foundation is a nonprofit based in Atlanta, Georgia, that supplies underwear, sports bras, socks and hygiene products to emergency shelters and supportive housing programs for women surviving domestic violence, human trafficking and homelessness. It was founded in December 2021 by recruiter Kathy Nunnally Anemogiannis and her family in memory of her daughter, Athena. […] The post Customer Spotlight – Inside the Eleos Foundation: A Conversation With Recruiter Kathy Nunnally Anemogiannis",
+      "url": "https://hrtechfeed.com/customer-spotlight-inside-the-eleos-foundation-a-conversation-with-recruiter-kathy-nunnally-anemogiannis/?utm_source=rss&utm_medium=rss&utm_campaign=customer-spotlight-inside-the-eleos-foundation-a-conversation-with-recruiter-kathy-nunnally-anemogiannis",
+      "published": "2026-12-15T12:59:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Beyond the Job Board: Unlocking the Passive Talent Opportunity for Recruitment Platforms",
+      "summary": "What if every vacancy created within your recruitment platform could reach candidates who weren’t actively looking for their next job? For ATS, HCM and recruitment CRM providers, embedded social recruitment advertising represents an opportunity to help customers access a broader talent pool, differentiate their platform and unlock new revenue The post Beyond the Job Board: Unlocking the Passive Talent Opportunity for Recruitment Platforms appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/beyond-the-job-board-unlocking-the-passive-talent-opportunity-for-recruitment-platforms/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-job-board-unlocking-the-passive-talent-opportunity-for-recruitment-platforms",
+      "published": "2026-12-15T12:17:25Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
+      "summary": "SAP SuccessFactors Role-Based Permissions (RBP) is a powerful access control model — but auditing it at scale could be complex and time consuming. The native Admin Center UI lets you inspect individual roles, groups, and assignments one at a time. It works well for day-to-day administration. It allows comparison capabilities between 2 users or 2 roles and […] The post SAP SuccessFactors RBP Permissions Check for Compliance appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-successfactors-rbp-permissions-check-for-compliance-2/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-rbp-permissions-check-for-compliance-2",
+      "published": "2026-12-15T09:43:37Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for UK",
+      "summary": "Dear All, I hope you are doing well. I am excited to announce the latest 2H 2026 updates for two SAP Best Practices Solution for United Kingdom both related to payroll processing. SAP Best Practices for SAP SuccessFactors Employee Central Payroll SAP Best Practices for Payroll Control Center These packages are valuable for those looking for an […] The post 2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for UK appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-uk/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-uk",
+      "published": "2026-12-15T02:15:54Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+      "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
+      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
+      "published": "2026-12-14T20:59:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "This job market is exhausting for everyone",
+      "summary": "Job seekers are frustrated about ghost jobs while recruiters are questioning the viability of their applicants, surveys show.",
+      "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/",
+      "published": "2026-12-14T20:59:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Candidate experience"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
+      "summary": "Recent reports show that the cognitive load of mandated AI use is becoming too much for a lot of workers to bear.",
+      "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
+      "published": "2026-12-14T20:58:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "5 new rules to keep aware of moving into 2027",
+      "summary": "The federal government released a flurry of rules in the last moments of 2026 that will take effect early next year.",
+      "url": "https://www.hrdive.com/news/5-new-rules-to-keep-aware-of-moving-into-2027/877183/",
+      "published": "2026-12-14T17:22:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Jersey Hired Introduces AI-Powered Job Matching",
+      "summary": "NEW BRUNSWICK, N.J., — Jersey Hired, New Jersey’s hyper-local employment platform and recruitment solutions provider, has announced the introduction of AI-powered job matching technology designed to fundamentally improve how job seekers discover employment opportunities across the Garden State. The latest enhancement to JerseyHired.com moves beyond the traditional job board experience, where candidates are typically required […] The post Jersey Hired Introduces AI-Powered Job Matching appeared f",
+      "url": "https://hrtechfeed.com/jersey-hired-introduces-ai-powered-job-matching/?utm_source=rss&utm_medium=rss&utm_campaign=jersey-hired-introduces-ai-powered-job-matching",
+      "published": "2026-12-14T16:51:53Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Recruiter Fees Explained: Contingency vs Retained Search vs Direct Hire",
+      "summary": "The right recruiter fee model depends on four things: how hard the role is to fill, how committed the client is, how much unpaid work your firm can carry and how much delivery capacity you have. Contingency suits clearly scoped roles you can fill quickly. Retained search suits senior, confidential or scarce-talent searches that need […] The post Recruiter Fees Explained: Contingency vs Retained Search vs Direct Hire appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/recruiter-fees-explained-contingency-vs-retained-search-vs-direct-hire/?utm_source=rss&utm_medium=rss&utm_campaign=recruiter-fees-explained-contingency-vs-retained-search-vs-direct-hire",
+      "published": "2026-12-14T16:22:30Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Recruiting Software Review: Six Questions Before 2027",
+      "summary": "The end of the year is a sensible time to look hard at your recruiting software. Desks are quieter, budgets for next year are being set, and for a lot of firms the renewal date sits somewhere in the first quarter. This review is six questions long. There’s no scoring. You’ll probably know most of […] The post Recruiting Software Review: Six Questions Before 2027 appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/recruiting-software-review-six-questions-before-2027/?utm_source=rss&utm_medium=rss&utm_campaign=recruiting-software-review-six-questions-before-2027",
+      "published": "2026-12-14T15:38:44Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "4 Ways AI Agents Are Changing Employee Development & Internal Mobility",
+      "summary": "Internal hiring has dropped to just 3% of nonexecutive roles. Not because organizations lack the intent, but because doing career development well for every person, at scale, has never been easy. Four AI agents in the Career and Talent Development Assistant are changing that. Here is how. The post 4 Ways AI Agents Are Changing Employee Development & Internal Mobility appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/4-ways-ai-agents-are-changing-employee-development-internal-mobility/?utm_source=rss&utm_medium=rss&utm_campaign=4-ways-ai-agents-are-changing-employee-development-internal-mobility",
+      "published": "2026-12-14T14:22:36Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
     {
       "title": "AI isn’t making you dumb, lazy AI use is – HR Executive",
       "summary": "AI isn’t making you dumb, lazy AI use is HR Executive The post AI isn’t making you dumb, lazy AI use is – HR Executive appeared first on HR Tech Feed .",
@@ -57,21 +230,6 @@
       "vendors": []
     },
     {
-      "title": "SAP SuccessFactors RBP Permissions Check for Compliance",
-      "summary": "SAP SuccessFactors Role-Based Permissions (RBP) is a powerful access control model — but auditing it at scale is difficult. The native Admin Center UI lets you inspect individual roles, groups, and assignments one at a time. It works well for day-to-day administration. It fails completely for compliance and to evaluate changes across the time and between instances. Here’s […] The post SAP SuccessFactors RBP Permissions Check for Compliance appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-successfactors-rbp-permissions-check-for-compliance/?utm_source=rss&utm_medium=rss&utm_campaign=sap-successfactors-rbp-permissions-check-for-compliance",
-      "published": "2026-12-14T10:39:05Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
       "title": "Surviving the 401(k) audit: How small businesses can overcome the compliance workload",
       "summary": "Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.",
       "url": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/",
@@ -81,19 +239,6 @@
       "region": "US",
       "categories": [
         "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
-      "summary": "The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, an objective that has met mixed legal success.",
-      "url": "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/",
-      "published": "2026-12-11T21:02:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Talent acquisition"
       ],
       "vendors": []
     },
@@ -122,127 +267,6 @@
         "Market moves"
       ],
       "vendors": []
-    },
-    {
-      "title": "AI is getting cheaper. So, why might HR pay more? – HR Executive",
-      "summary": "AI is getting cheaper. So, why might HR pay more? HR Executive The post AI is getting cheaper. So, why might HR pay more? – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-is-getting-cheaper-so-why-might-hr-pay-more-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-getting-cheaper-so-why-might-hr-pay-more-hr-executive",
-      "published": "2026-12-11T13:22:25Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The Robot Will Call You Now, and Other December News",
-      "summary": "Happy Friday, Job Board Doctor friends. It is mid-December, and my birthday week, which means the press release wire is buzzing before everyone logs off for the year. No big investigation this week. I went through the news stack instead and pulled five items worth your time: two on AI in hiring, three on where […] The post The Robot Will Call You Now, and Other December News appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-robot-will-call-you-now-and-other-december-news/?utm_source=rss&utm_medium=rss&utm_campaign=the-robot-will-call-you-now-and-other-december-news",
-      "published": "2026-12-11T12:33:27Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Cyberattacks disrupt unemployment systems, raising AI security concerns – HR Executive",
-      "summary": "Cyberattacks disrupt unemployment systems, raising AI security concerns HR Executive The post Cyberattacks disrupt unemployment systems, raising AI security concerns – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/cyberattacks-disrupt-unemployment-systems-raising-ai-security-concerns-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=cyberattacks-disrupt-unemployment-systems-raising-ai-security-concerns-hr-executive",
-      "published": "2026-12-11T12:32:29Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "How to Win Clients for a Recruitment Agency: A BD Playbook",
-      "summary": "Winning clients for a recruitment agency comes down to a repeatable sales motion: pick the companies you can serve well, watch for hiring signals, start a relevant conversation, follow up with something useful each time and track every step in your CRM. Do that every week, not in bursts, and new business stops depending […] The post How to Win Clients for a Recruitment Agency: A BD Playbook appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/how-to-win-clients-for-a-recruitment-agency-a-bd-playbook/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-win-clients-for-a-recruitment-agency-a-bd-playbook",
-      "published": "2026-12-11T10:20:32Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Meet Garrett Komyati: The Person Who Picks Up When You Call PCRM",
-      "summary": "Garrett Komyati is a Solutions Implementation Consultant at PCRM. He answers support calls and tickets, and he trains new customers on the software. If you’ve called PCRM for help, or sat in your first training session with us, there’s a good chance you’ve already spoken to him. We asked Garrett about the question new customers […] The post Meet Garrett Komyati: The Person Who Picks Up When You Call PCRM appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/meet-garrett-komyati-the-person-who-picks-up-when-you-call-pcrm/?utm_source=rss&utm_medium=rss&utm_campaign=meet-garrett-komyati-the-person-who-picks-up-when-you-call-pcrm",
-      "published": "2026-12-11T10:06:57Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP Enable Now and WalkMe Adoption Sessions 2027 (Americas)",
-      "summary": "SAP Enable Now and WalkMe weekly Adoption Sessions series calendar for 2027 (Americas time zone). The post SAP Enable Now and WalkMe Adoption Sessions 2027 (Americas) appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-enable-now-and-walkme-adoption-sessions-2027-americas/?utm_source=rss&utm_medium=rss&utm_campaign=sap-enable-now-and-walkme-adoption-sessions-2027-americas",
-      "published": "2026-12-10T22:31:43Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Adoption & buying"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "HR should expect capacity to dip as it implements AI, research says",
-      "summary": "“HR must first invest time to make time,” according to McLean & Co.",
-      "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
-      "published": "2026-12-10T21:38:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The 2027 Lighthouse Tech Awards: What to Expect When They Open",
-      "summary": "Every year, the HR technology market gets louder and more crowded. New tools. New features. Bigger promises. More AI. For HR, talent, and learning leaders trying to make real decisions with real budgets, it can feel impossible to keep up. Six years ago, we launched the Lighthouse Tech Awards to highlight the HR and workforce […] The post The 2027 Lighthouse Tech Awards: What to Expect When They Open appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-2027-lighthouse-tech-awards-what-to-expect-when-they-open/?utm_source=rss&utm_medium=rss&utm_campaign=the-2027-lighthouse-tech-awards-what-to-expect-when-they-open",
-      "published": "2026-12-10T20:47:17Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP Enable Now – Adoption Sessions 2027 (Americas)",
-      "summary": "SAP Enable Now and WalkMe weekly Adoption Sessions series calendar for 2027 (Americas time zone). The post SAP Enable Now – Adoption Sessions 2027 (Americas) appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-enable-now-adoption-sessions-2027-americas/?utm_source=rss&utm_medium=rss&utm_campaign=sap-enable-now-adoption-sessions-2027-americas",
-      "published": "2026-12-10T17:59:35Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Adoption & buying"
-      ],
-      "vendors": [
-        "SAP"
-      ]
     }
   ]
 }
