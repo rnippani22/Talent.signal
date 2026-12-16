@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T13:56:52Z",
+  "generatedAt": "2026-12-16T08:34:57Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 19,
+  "itemCount": 20,
   "sources": [
     {
       "name": "HR Dive",
@@ -18,6 +18,73 @@
   "errors": [],
   "items": [
     {
+      "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
+      "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
+      "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
+      "published": "2026-12-15T21:40:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Lighthouse Innovation Awards 2026 winners",
+      "summary": "Meet the 2026 Lighthouse Innovation Awards winners Five organizations have won the 2026 Lighthouse Innovation Awards for turning people-centered practices into measurable business results: Caliber Collision, KEO International Consultants, PetSmart, and Cooper’s Hawk Winery & Restaurants, and Paychex. Their wins span hiring, payroll and workforce operations, recognition, and learning. The awards recognize organizations that create […] The post Lighthouse Innovation Awards 2026 winners appeared fi",
+      "url": "https://hrtechfeed.com/lighthouse-innovation-awards-2026-winners/?utm_source=rss&utm_medium=rss&utm_campaign=lighthouse-innovation-awards-2026-winners",
+      "published": "2026-12-15T20:52:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Is AI Proctoring a Lie Detector?",
+      "summary": "A class action alleges AI interview proctoring is a lie detector test under Massachusetts law. Kate Achille on Marshall v. Talview. Up Next at WorkTech, a crossover of the WorkTech Podcast and Up Next at Work. Full episode on the WorkTech channel. #HRTech #AIHiring #FutureOfWork The post Is AI Proctoring a Lie Detector? appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/is-ai-proctoring-a-lie-detector/?utm_source=rss&utm_medium=rss&utm_campaign=is-ai-proctoring-a-lie-detector",
+      "published": "2026-12-15T19:21:39Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI and Jobs: Two Datasets, No Verdict | Up Next at WorkTech",
+      "summary": "Is AI taking jobs? The Up Next at WorkTech hosts weigh the evidence, then cover the Talview lawsuit, SHRM’s DCI deal, Talentech and Jobylon, and Workday’s C1.ai close. George LaRocque and Kate Achille close out 2026 with the week’s HR tech news. Up Next at WorkTech is a crossover of the WorkTech Podcast and Kate’s […] The post AI and Jobs: Two Datasets, No Verdict | Up Next at WorkTech appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-and-jobs-two-datasets-no-verdict-up-next-at-worktech/?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-jobs-two-datasets-no-verdict-up-next-at-worktech",
+      "published": "2026-12-15T18:02:20Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": [
+        "Workday"
+      ]
+    },
+    {
+      "title": "Chris Russell – Applicant Tracking Systems and AI in Recruiting",
+      "summary": "How could applicant tracking systems use AI to improve the hiring experience for candidates and employers? Host David Turetsky and recruiting technology expert Chris Russell discuss the pressures shaping recruiting, including a flood of applications, fraudulent submissions, identity verification, and the challenge of matching people with relevant roles. They The post Chris Russell – Applicant Tracking Systems and AI in Recruiting appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/chris-russell-applicant-tracking-systems-and-ai-in-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=chris-russell-applicant-tracking-systems-and-ai-in-recruiting",
+      "published": "2026-12-15T14:01:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
       "title": "HR Tech Partnership Roundup",
       "summary": "Who’s partnering with who in the HR Technology world. HiringThing, a leading recruiting platform built for PEO and HR technology partnerships, today announced a new partnership with PRO Software, a comprehensive PEO management platform serving professional employer organizations across the country. The partnership integrates HiringThing’s modern ATS directly into the PRO Software ecosystem, giving PRO […] The post HR Tech Partnership Roundup appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/hr-tech-partnership-roundup-4/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-partnership-roundup-4",
@@ -27,6 +94,19 @@
       "region": "Global",
       "categories": [
         "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "The AI chatbot’s days are numbered, and 3 other predictions for 2027 – HR Executive",
+      "summary": "The AI chatbot’s days are numbered, and 3 other predictions for 2027 HR Executive The post The AI chatbot’s days are numbered, and 3 other predictions for 2027 – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-ai-chatbots-days-are-numbered-and-3-other-predictions-for-2027-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=the-ai-chatbots-days-are-numbered-and-3-other-predictions-for-2027-hr-executive",
+      "published": "2026-12-15T13:06:51Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
       ],
       "vendors": []
     },
@@ -53,6 +133,19 @@
       "region": "Global",
       "categories": [
         "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "2027’s biggest threat? The ‘relentless pursuit of AI productivity’ – HR Executive",
+      "summary": "2027’s biggest threat? The ‘relentless pursuit of AI productivity’ HR Executive The post 2027’s biggest threat? The ‘relentless pursuit of AI productivity’ – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/2027s-biggest-threat-the-relentless-pursuit-of-ai-productivity-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=2027s-biggest-threat-the-relentless-pursuit-of-ai-productivity-hr-executive",
+      "published": "2026-12-15T12:16:59Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
       ],
       "vendors": []
     },
@@ -187,84 +280,6 @@
       "region": "Global",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI isn’t making you dumb, lazy AI use is – HR Executive",
-      "summary": "AI isn’t making you dumb, lazy AI use is HR Executive The post AI isn’t making you dumb, lazy AI use is – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-isnt-making-you-dumb-lazy-ai-use-is-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-isnt-making-you-dumb-lazy-ai-use-is-hr-executive",
-      "published": "2026-12-14T13:19:55Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Which US cities use AI the most? – HR Executive",
-      "summary": "Which US cities use AI the most? HR Executive The post Which US cities use AI the most? – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/which-us-cities-use-ai-the-most-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=which-us-cities-use-ai-the-most-hr-executive",
-      "published": "2026-12-14T12:14:22Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Kroger faces federal probe over foreign hiring after layoffs – HR Executive",
-      "summary": "Kroger faces federal probe over foreign hiring after layoffs HR Executive The post Kroger faces federal probe over foreign hiring after layoffs – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/kroger-faces-federal-probe-over-foreign-hiring-after-layoffs-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=kroger-faces-federal-probe-over-foreign-hiring-after-layoffs-hr-executive",
-      "published": "2026-12-14T12:04:35Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Surviving the 401(k) audit: How small businesses can overcome the compliance workload",
-      "summary": "Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.",
-      "url": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/",
-      "published": "2026-12-14T10:00:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "No Pulse, No Problem: Zombie Recruiters and Agentic AI",
-      "summary": "AI-driven recruiting and HR automation creates serious security risks when agents receive excessive permissions. Fraudsters can exploit onboarding, payroll, and identity systems, while organizations prioritize speed and convenience over controls. The article urges zero-trust access, independent authorization for sensitive changes, rigorous vendor testing, and greater CISO involvement in hiring integrity and agent governance. The post No Pulse, No Problem: Zombie Recruiters and Agentic AI appeare",
-      "url": "https://hrtechfeed.com/no-pulse-no-problem-zombie-recruiters-and-agentic-ai/?utm_source=rss&utm_medium=rss&utm_campaign=no-pulse-no-problem-zombie-recruiters-and-agentic-ai",
-      "published": "2026-12-11T18:54:14Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Top 10(ish) TATech Announcements of 2026",
-      "summary": "Aptitude Research A year of agents, acquisitions and open platforms Every December, Tim Sackett and I look back at the announcements that shaped talent acquisition technology. This year the list was hard to keep to ten. We ended up with sixteen (close to 10!), and almost every one of them The post Top 10(ish) TATech Announcements of 2026 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/top-10ish-tatech-announcements-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10ish-tatech-announcements-of-2026",
-      "published": "2026-12-11T16:27:32Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
       ],
       "vendors": []
     }
