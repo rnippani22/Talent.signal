@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T21:04:27Z",
+  "generatedAt": "2026-12-17T05:53:14Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 19,
+  "itemCount": 20,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,45 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy",
+      "summary": "In this episode of the RecTech Podcast, host Chris sits down with Joel Horsford, founder and CEO of RadEmploy—an AI-powered workforce platform built exclusively for the medical imaging industry. After spending 15 years on the frontlines as a licensed radiology technologist and head of operations, Joe experienced firsthand the severe staffing shortages and burnout plaguing […] The post Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy appeared first on HR Tech",
+      "url": "https://hrtechfeed.com/fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy",
+      "published": "2026-12-16T21:10:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Stop posting to 100 job boards",
+      "summary": "Neil Costa of HireClix on why a hundred job boards is the wrong place to spend a distribution budget. Recruiting Shift, session one. Full episode: https://1worktech.com/podcast/ #TalentAcquisition #RecruitmentMarketing #HRTech The post Stop posting to 100 job boards appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/stop-posting-to-100-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=stop-posting-to-100-job-boards",
+      "published": "2026-12-16T20:27:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix",
+      "summary": "George LaRocque and HireClix CEO Neil Costa open the Recruiting Shift series with attraction and discovery: how candidates find employers now that Google and ChatGPT shape the search. This series is sponsored by HireClix. Recorded live on LinkedIn on December 8, 2026. Candidates search differently than they did two years ago, and employer discovery is […] The post Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix/?utm_source=rss&utm_medium=rss&utm_campaign=winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix",
+      "published": "2026-12-16T20:02:08Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
     {
       "title": "Bullhorn joins U.S. Department of Labor’s Super Intelligence (SI) Workforce Hub as Founding Partner, contributing proprietary labor market insights",
       "summary": "U.S. Department of Labor taps Bullhorn for proprietary staffing and labor market statistics to help assess AI’s impact on the American workforce BOSTON – December 16, 2026 – Bullhorn, the global leader in software for the staffing and recruitment industry, today announced it has joined the U.S. Department of Labor’s (DOL) Super Intelligence (SI) Workforce […] The post Bullhorn joins U.S. Department of Labor’s Super Intelligence (SI) Workforce Hub as Founding Partner, contributing proprietary lab",
@@ -202,32 +241,6 @@
       "region": "Global",
       "categories": [
         "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Beyond the Job Board: Unlocking the Passive Talent Opportunity for Recruitment Platforms",
-      "summary": "What if every vacancy created within your recruitment platform could reach candidates who weren’t actively looking for their next job? For ATS, HCM and recruitment CRM providers, embedded social recruitment advertising represents an opportunity to help customers access a broader talent pool, differentiate their platform and unlock new revenue The post Beyond the Job Board: Unlocking the Passive Talent Opportunity for Recruitment Platforms appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/beyond-the-job-board-unlocking-the-passive-talent-opportunity-for-recruitment-platforms/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-job-board-unlocking-the-passive-talent-opportunity-for-recruitment-platforms",
-      "published": "2026-12-15T12:17:25Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "2027’s biggest threat? The ‘relentless pursuit of AI productivity’ – HR Executive",
-      "summary": "2027’s biggest threat? The ‘relentless pursuit of AI productivity’ HR Executive The post 2027’s biggest threat? The ‘relentless pursuit of AI productivity’ – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2027s-biggest-threat-the-relentless-pursuit-of-ai-productivity-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=2027s-biggest-threat-the-relentless-pursuit-of-ai-productivity-hr-executive",
-      "published": "2026-12-15T12:16:59Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
       ],
       "vendors": []
     },

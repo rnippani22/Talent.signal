@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:04:27Z",
+  "generatedAt": "2026-12-17T05:53:14Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,45 @@
   ],
   "coverage": [
     {
+      "title": "Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy",
+      "summary": "In this episode of the RecTech Podcast, host Chris sits down with Joel Horsford, founder and CEO of RadEmploy—an AI-powered workforce platform built exclusively for the medical imaging industry. After spending 15 years on the frontlines as a licensed radiology technologist and head of operations, Joe experienced firsthand the severe staffing shortages and burnout plaguing […] The post Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy appeared first on HR Tech",
+      "url": "https://hrtechfeed.com/fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy",
+      "published": "2026-12-16T21:10:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Stop posting to 100 job boards",
+      "summary": "Neil Costa of HireClix on why a hundred job boards is the wrong place to spend a distribution budget. Recruiting Shift, session one. Full episode: https://1worktech.com/podcast/ #TalentAcquisition #RecruitmentMarketing #HRTech The post Stop posting to 100 job boards appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/stop-posting-to-100-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=stop-posting-to-100-job-boards",
+      "published": "2026-12-16T20:27:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix",
+      "summary": "George LaRocque and HireClix CEO Neil Costa open the Recruiting Shift series with attraction and discovery: how candidates find employers now that Google and ChatGPT shape the search. This series is sponsored by HireClix. Recorded live on LinkedIn on December 8, 2026. Candidates search differently than they did two years ago, and employer discovery is […] The post Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix/?utm_source=rss&utm_medium=rss&utm_campaign=winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix",
+      "published": "2026-12-16T20:02:08Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
       "title": "Every AI Agent Needs A Brain.",
       "summary": "Galileo Inside® Powers Copilot, Workday, HiBob, Ema, and more. Computing has made an epic shift: AI business agents are the new platform. Personal AI tools like Copilot, Claude, Sana, and now Muse, Dots, Alexa, and Claude Duet will become our “primary interface” to work and life. They listen, suggest solutions, and solve problems before we […] The post Every AI Agent Needs A Brain. appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/every-ai-agent-needs-a-brain/?utm_source=rss&utm_medium=rss&utm_campaign=every-ai-agent-needs-a-brain",
@@ -316,45 +355,6 @@
       "summary": "Who’s partnering with who in the HR Technology world. HiringThing, a leading recruiting platform built for PEO and HR technology partnerships, today announced a new partnership with PRO Software, a comprehensive PEO management platform serving professional employer organizations across the country. The partnership integrates HiringThing’s modern ATS directly into the PRO Software ecosystem, giving PRO […] The post HR Tech Partnership Roundup appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/hr-tech-partnership-roundup-4/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-partnership-roundup-4",
       "published": "2026-12-15T13:46:51Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "The AI chatbot’s days are numbered, and 3 other predictions for 2027 – HR Executive",
-      "summary": "The AI chatbot’s days are numbered, and 3 other predictions for 2027 HR Executive The post The AI chatbot’s days are numbered, and 3 other predictions for 2027 – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-ai-chatbots-days-are-numbered-and-3-other-predictions-for-2027-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=the-ai-chatbots-days-are-numbered-and-3-other-predictions-for-2027-hr-executive",
-      "published": "2026-12-15T13:06:51Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Beyond the Job Board: Unlocking the Passive Talent Opportunity for Recruitment Platforms",
-      "summary": "What if every vacancy created within your recruitment platform could reach candidates who weren’t actively looking for their next job? For ATS, HCM and recruitment CRM providers, embedded social recruitment advertising represents an opportunity to help customers access a broader talent pool, differentiate their platform and unlock new revenue The post Beyond the Job Board: Unlocking the Passive Talent Opportunity for Recruitment Platforms appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/beyond-the-job-board-unlocking-the-passive-talent-opportunity-for-recruitment-platforms/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-job-board-unlocking-the-passive-talent-opportunity-for-recruitment-platforms",
-      "published": "2026-12-15T12:17:25Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "2027’s biggest threat? The ‘relentless pursuit of AI productivity’ – HR Executive",
-      "summary": "2027’s biggest threat? The ‘relentless pursuit of AI productivity’ HR Executive The post 2027’s biggest threat? The ‘relentless pursuit of AI productivity’ – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2027s-biggest-threat-the-relentless-pursuit-of-ai-productivity-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=2027s-biggest-threat-the-relentless-pursuit-of-ai-productivity-hr-executive",
-      "published": "2026-12-15T12:16:59Z",
       "source": "HR Tech Feed",
       "sourceHome": "https://hrtechfeed.com/",
       "region": "Global",
