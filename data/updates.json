@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T13:06:38Z",
-  "sourceCount": 1,
+  "generatedAt": "2026-12-17T22:06:02Z",
+  "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 4,
+  "itemCount": 18,
   "sources": [
     {
       "name": "HR Dive",
@@ -15,13 +15,237 @@
       "region": "Global"
     }
   ],
-  "errors": [
-    {
-      "source": "HR Tech Feed",
-      "reason": "The read operation timed out"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+      "summary": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
+      "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+      "published": "2026-12-17T20:55:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Is the holiday bonus disappearing?",
+      "summary": "Glassdoor reviews “often juxtapose holiday bonus cuts against record profits or productivity,” the company said, pointing to ongoing workforce tension.",
+      "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
+      "published": "2026-12-17T17:09:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Recruiting Shift – Top of Funnel: Where Recruitment Marketing Meets Sourcing",
+      "summary": "Most teams run recruitment marketing and direct sourcing as separate programs, with separate budgets, separate dashboards, and separate definitions of a good candidate. Candidates don’t see that split. Neither should your data. Session 2 of Recruiting Shift: Winning the Apply brings together Neil Costa, CEO and Founder of HireClix, and Andre Boulais, SVP of Revenue […] The post Recruiting Shift – Top of Funnel: Where Recruitment Marketing Meets Sourcing appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/recruiting-shift-top-of-funnel-where-recruitment-marketing-meets-sourcing/?utm_source=rss&utm_medium=rss&utm_campaign=recruiting-shift-top-of-funnel-where-recruitment-marketing-meets-sourcing",
+      "published": "2026-12-17T16:52:37Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI hiring governance is turning HR compliance into a design problem – HR Executive",
+      "summary": "AI hiring governance is turning HR compliance into a design problem HR Executive The post AI hiring governance is turning HR compliance into a design problem – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-hiring-governance-is-turning-hr-compliance-into-a-design-problem-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-hiring-governance-is-turning-hr-compliance-into-a-design-problem-hr-executive",
+      "published": "2026-12-17T13:36:17Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Kathi Enderes – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
+      "summary": "Kathi Enderes and David Turetsky discuss how HR teams are moving beyond simply adding AI to existing processes. They explore how organizations can redesign workflows around AI, focus on use cases that create business value, and rethink which steps, such as interviews or resumes for some frontline roles, may no The post Kathi Enderes – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/kathi-enderes-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=kathi-enderes-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
+      "published": "2026-12-17T13:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "AI adoption is up, but the payoff is still hard to find – HR Executive",
+      "summary": "AI adoption is up, but the payoff is still hard to find HR Executive The post AI adoption is up, but the payoff is still hard to find – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/ai-adoption-is-up-but-the-payoff-is-still-hard-to-find-hr-executive-2/?utm_source=rss&utm_medium=rss&utm_campaign=ai-adoption-is-up-but-the-payoff-is-still-hard-to-find-hr-executive-2",
+      "published": "2026-12-17T12:00:58Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US",
+      "summary": "We are excited to announce the 2H 2026 release updates for two SAP Best Practices solutions for the United States: SAP Best Practices for SAP SuccessFactors Employee Central Payroll, and SAP Best Practices for Payroll Control Center. Read on to discover the building blocks, key features, and business benefits included in this release. The post 2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-us/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-us",
+      "published": "2026-12-17T06:13:12Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy",
+      "summary": "In this episode of the RecTech Podcast, host Chris sits down with Joel Horsford, founder and CEO of RadEmploy—an AI-powered workforce platform built exclusively for the medical imaging industry. After spending 15 years on the frontlines as a licensed radiology technologist and head of operations, Joe experienced firsthand the severe staffing shortages and burnout plaguing […] The post Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy appeared first on HR Tech",
+      "url": "https://hrtechfeed.com/fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy",
+      "published": "2026-12-16T21:10:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Stop posting to 100 job boards",
+      "summary": "Neil Costa of HireClix on why a hundred job boards is the wrong place to spend a distribution budget. Recruiting Shift, session one. Full episode: https://1worktech.com/podcast/ #TalentAcquisition #RecruitmentMarketing #HRTech The post Stop posting to 100 job boards appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/stop-posting-to-100-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=stop-posting-to-100-job-boards",
+      "published": "2026-12-16T20:27:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix",
+      "summary": "George LaRocque and HireClix CEO Neil Costa open the Recruiting Shift series with attraction and discovery: how candidates find employers now that Google and ChatGPT shape the search. This series is sponsored by HireClix. Recorded live on LinkedIn on December 8, 2026. Candidates search differently than they did two years ago, and employer discovery is […] The post Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix/?utm_source=rss&utm_medium=rss&utm_campaign=winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix",
+      "published": "2026-12-16T20:02:08Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Bullhorn joins U.S. Department of Labor’s Super Intelligence (SI) Workforce Hub as Founding Partner, contributing proprietary labor market insights",
+      "summary": "U.S. Department of Labor taps Bullhorn for proprietary staffing and labor market statistics to help assess AI’s impact on the American workforce BOSTON – December 16, 2026 – Bullhorn, the global leader in software for the staffing and recruitment industry, today announced it has joined the U.S. Department of Labor’s (DOL) Super Intelligence (SI) Workforce […] The post Bullhorn joins U.S. Department of Labor’s Super Intelligence (SI) Workforce Hub as Founding Partner, contributing proprietary lab",
+      "url": "https://hrtechfeed.com/bullhorn-joins-u-s-department-of-labors-super-intelligence-si-workforce-hub-as-founding-partner-contributing-proprietary-labor-market-insights/?utm_source=rss&utm_medium=rss&utm_campaign=bullhorn-joins-u-s-department-of-labors-super-intelligence-si-workforce-hub-as-founding-partner-contributing-proprietary-labor-market-insights",
+      "published": "2026-12-16T16:43:12Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": [
+        "Bullhorn"
+      ]
+    },
+    {
+      "title": "Every AI Agent Needs A Brain.",
+      "summary": "Galileo Inside® Powers Copilot, Workday, HiBob, Ema, and more. Computing has made an epic shift: AI business agents are the new platform. Personal AI tools like Copilot, Claude, Sana, and now Muse, Dots, Alexa, and Claude Duet will become our “primary interface” to work and life. They listen, suggest solutions, and solve problems before we […] The post Every AI Agent Needs A Brain. appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/every-ai-agent-needs-a-brain/?utm_source=rss&utm_medium=rss&utm_campaign=every-ai-agent-needs-a-brain",
+      "published": "2026-12-16T14:15:46Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": [
+        "Workday"
+      ]
+    },
+    {
+      "title": "SaaStr Launches AI-Powered Executive Matching Service ‘Connect’ to Bypass Traditional Recruiting Fees",
+      "summary": "B2B software community and events giant SaaStr has officially entered the executive recruiting space with SaaStr AI Connect, an AI-driven talent-matching and networking platform built on top of its 250,000-member executive database. Announced by SaaStr founder and CEO Jason Lemkin on December 14, 2026, the tool is already generating more than 20,000 matches and introductions […] The post SaaStr Launches AI-Powered Executive Matching Service ‘Connect’ to Bypass Traditional Recruiting Fees appeare",
+      "url": "https://hrtechfeed.com/saastr-launches-ai-powered-executive-matching-service-connect-to-bypass-traditional-recruiting-fees/?utm_source=rss&utm_medium=rss&utm_campaign=saastr-launches-ai-powered-executive-matching-service-connect-to-bypass-traditional-recruiting-fees",
+      "published": "2026-12-16T14:13:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Chris Russell – Applicant Tracking Systems and AI in Recruiting",
+      "summary": "How could applicant tracking systems use AI to improve the hiring experience for candidates and employers? Host David Turetsky and recruiting technology expert Chris Russell discuss the pressures shaping recruiting, including a flood of applications, fraudulent submissions, identity verification, and the challenge of matching people with relevant roles. They The post Chris Russell – Applicant Tracking Systems and AI in Recruiting appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/chris-russell-applicant-tracking-systems-and-ai-in-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=chris-russell-applicant-tracking-systems-and-ai-in-recruiting",
+      "published": "2026-12-16T14:01:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "Firecrawl Partners with Hirebase to Bring Over 8 Million Live Job Listings to AI Agents",
+      "summary": "SAN FRANCISCO—Firecrawl, the company that gives AI agents access to the world’s knowledge through a single API, today announced a partnership with Hirebase to make over 8.2 million live job listings from nearly 1.2 million companies available through Alexandria, Firecrawl’s library of data providers. Job seekers can now search open roles inside the AI tools […] The post Firecrawl Partners with Hirebase to Bring Over 8 Million Live Job Listings to AI Agents appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/firecrawl-partners-with-hirebase-to-bring-over-8-million-live-job-listings-to-ai-agents/?utm_source=rss&utm_medium=rss&utm_campaign=firecrawl-partners-with-hirebase-to-bring-over-8-million-live-job-listings-to-ai-agents",
+      "published": "2026-12-16T13:53:59Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "If AI removes the bottom rung, companies need to build a new ladder – HR Executive",
+      "summary": "If AI removes the bottom rung, companies need to build a new ladder HR Executive The post If AI removes the bottom rung, companies need to build a new ladder – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/if-ai-removes-the-bottom-rung-companies-need-to-build-a-new-ladder-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=if-ai-removes-the-bottom-rung-companies-need-to-build-a-new-ladder-hr-executive",
+      "published": "2026-12-16T13:26:29Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "10 stories on the work AI created for HR in 2026 – HR Executive",
+      "summary": "10 stories on the work AI created for HR in 2026 HR Executive The post 10 stories on the work AI created for HR in 2026 – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/10-stories-on-the-work-ai-created-for-hr-in-2026-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=10-stories-on-the-work-ai-created-for-hr-in-2026-hr-executive",
+      "published": "2026-12-16T13:01:25Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
     {
       "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
       "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
@@ -32,45 +256,6 @@
       "region": "US",
       "categories": [
         "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "This job market is exhausting for everyone",
-      "summary": "Job seekers are frustrated about ghost jobs while recruiters are questioning the viability of their applicants, surveys show.",
-      "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/",
-      "published": "2026-12-14T20:59:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Candidate experience"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
-      "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
-      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
-      "published": "2026-12-14T20:59:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
-      "summary": "Recent reports show that the cognitive load of mandated AI use is becoming too much for a lot of workers to bear.",
-      "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
-      "published": "2026-12-14T20:58:00Z",
-      "source": "HR Dive",
-      "sourceHome": "https://www.hrdive.com/",
-      "region": "US",
-      "categories": [
-        "AI & automation"
       ],
       "vendors": []
     }
