@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:46:15Z",
+  "generatedAt": "2026-12-18T21:59:32Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,19 @@
   ],
   "coverage": [
     {
+      "title": "December doesn’t have to be a productivity drain – HR Executive",
+      "summary": "December doesn’t have to be a productivity drain HR Executive The post December doesn’t have to be a productivity drain – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/december-doesnt-have-to-be-a-productivity-drain-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=december-doesnt-have-to-be-a-productivity-drain-hr-executive",
+      "published": "2026-12-18T13:31:21Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
       "title": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive",
       "summary": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders HR Executive The post White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive",
@@ -217,6 +230,19 @@
       "vendors": [
         "Workday"
       ]
+    },
+    {
+      "title": "The Free Pass on AI Just Expired",
+      "summary": "Happy Friday, Job Board Doctor friends! For about the last three years the operating manual for AI has been short. I write a lot about consequences of AI for job seekers and the impact on humans. This week the consequences landed somewhere a lot of the business world finds easier to notice: on companies. Sure, […] The post The Free Pass on AI Just Expired appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-free-pass-on-ai-just-expired/?utm_source=rss&utm_medium=rss&utm_campaign=the-free-pass-on-ai-just-expired",
+      "published": "2026-12-18T11:11:28Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
     },
     {
       "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
@@ -313,60 +339,6 @@
       ],
       "vendors": [
         "SAP"
-      ]
-    },
-    {
-      "title": "Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy",
-      "summary": "In this episode of the RecTech Podcast, host Chris sits down with Joel Horsford, founder and CEO of RadEmploy—an AI-powered workforce platform built exclusively for the medical imaging industry. After spending 15 years on the frontlines as a licensed radiology technologist and head of operations, Joe experienced firsthand the severe staffing shortages and burnout plaguing […] The post Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy appeared first on HR Tech",
-      "url": "https://hrtechfeed.com/fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy",
-      "published": "2026-12-16T21:10:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Stop posting to 100 job boards",
-      "summary": "Neil Costa of HireClix on why a hundred job boards is the wrong place to spend a distribution budget. Recruiting Shift, session one. Full episode: https://1worktech.com/podcast/ #TalentAcquisition #RecruitmentMarketing #HRTech The post Stop posting to 100 job boards appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/stop-posting-to-100-job-boards/?utm_source=rss&utm_medium=rss&utm_campaign=stop-posting-to-100-job-boards",
-      "published": "2026-12-16T20:27:21Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix",
-      "summary": "George LaRocque and HireClix CEO Neil Costa open the Recruiting Shift series with attraction and discovery: how candidates find employers now that Google and ChatGPT shape the search. This series is sponsored by HireClix. Recorded live on LinkedIn on December 8, 2026. Candidates search differently than they did two years ago, and employer discovery is […] The post Winning the Apply: How Candidates Find Employers in the AI Era | Neil Costa, HireClix appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix/?utm_source=rss&utm_medium=rss&utm_campaign=winning-the-apply-how-candidates-find-employers-in-the-ai-era-neil-costa-hireclix",
-      "published": "2026-12-16T20:02:08Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Every AI Agent Needs A Brain.",
-      "summary": "Galileo Inside® Powers Copilot, Workday, HiBob, Ema, and more. Computing has made an epic shift: AI business agents are the new platform. Personal AI tools like Copilot, Claude, Sana, and now Muse, Dots, Alexa, and Claude Duet will become our “primary interface” to work and life. They listen, suggest solutions, and solve problems before we […] The post Every AI Agent Needs A Brain. appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/every-ai-agent-needs-a-brain/?utm_source=rss&utm_medium=rss&utm_campaign=every-ai-agent-needs-a-brain",
-      "published": "2026-12-16T14:15:46Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": [
-        "Workday"
       ]
     }
   ]
