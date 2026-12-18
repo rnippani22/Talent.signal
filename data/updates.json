@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T05:24:31Z",
+  "generatedAt": "2026-12-18T12:46:15Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 18,
+  "itemCount": 17,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,36 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive",
+      "summary": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders HR Executive The post White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive",
+      "published": "2026-12-18T12:15:51Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "Workday"
+      ]
+    },
+    {
+      "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
+      "summary": "Everyone knows the express checkout is faster. Until someone brings 47 items. The post SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision/?utm_source=rss&utm_medium=rss&utm_campaign=sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision",
+      "published": "2026-12-18T05:49:39Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
     {
       "title": "Employees worry leaders will give AI the credit for their work, survey finds",
       "summary": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
@@ -206,45 +236,6 @@
       "region": "Global",
       "categories": [
         "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Chris Russell – Applicant Tracking Systems and AI in Recruiting",
-      "summary": "How could applicant tracking systems use AI to improve the hiring experience for candidates and employers? Host David Turetsky and recruiting technology expert Chris Russell discuss the pressures shaping recruiting, including a flood of applications, fraudulent submissions, identity verification, and the challenge of matching people with relevant roles. They The post Chris Russell – Applicant Tracking Systems and AI in Recruiting appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/chris-russell-applicant-tracking-systems-and-ai-in-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=chris-russell-applicant-tracking-systems-and-ai-in-recruiting",
-      "published": "2026-12-16T14:01:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Firecrawl Partners with Hirebase to Bring Over 8 Million Live Job Listings to AI Agents",
-      "summary": "SAN FRANCISCO—Firecrawl, the company that gives AI agents access to the world’s knowledge through a single API, today announced a partnership with Hirebase to make over 8.2 million live job listings from nearly 1.2 million companies available through Alexandria, Firecrawl’s library of data providers. Job seekers can now search open roles inside the AI tools […] The post Firecrawl Partners with Hirebase to Bring Over 8 Million Live Job Listings to AI Agents appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/firecrawl-partners-with-hirebase-to-bring-over-8-million-live-job-listings-to-ai-agents/?utm_source=rss&utm_medium=rss&utm_campaign=firecrawl-partners-with-hirebase-to-bring-over-8-million-live-job-listings-to-ai-agents",
-      "published": "2026-12-16T13:53:59Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "If AI removes the bottom rung, companies need to build a new ladder – HR Executive",
-      "summary": "If AI removes the bottom rung, companies need to build a new ladder HR Executive The post If AI removes the bottom rung, companies need to build a new ladder – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/if-ai-removes-the-bottom-rung-companies-need-to-build-a-new-ladder-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=if-ai-removes-the-bottom-rung-companies-need-to-build-a-new-ladder-hr-executive",
-      "published": "2026-12-16T13:26:29Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
       ],
       "vendors": []
     },

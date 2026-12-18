@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:24:31Z",
+  "generatedAt": "2026-12-18T12:46:15Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,36 @@
   ],
   "coverage": [
     {
+      "title": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive",
+      "summary": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders HR Executive The post White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive",
+      "published": "2026-12-18T12:15:51Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Product releases"
+      ],
+      "vendors": [
+        "Workday"
+      ]
+    },
+    {
+      "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
+      "summary": "Everyone knows the express checkout is faster. Until someone brings 47 items. The post SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision/?utm_source=rss&utm_medium=rss&utm_campaign=sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision",
+      "published": "2026-12-18T05:49:39Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Implementation"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
       "title": "The Human-AI Era Is Here. What’s Next? 6 Enterprise Transformation Trends for 2027",
       "summary": "The post The Human-AI Era Is Here. What’s Next? 6 Enterprise Transformation Trends for 2027 appeared first on Avature. The post The Human-AI Era Is Here. What’s Next? 6 Enterprise Transformation Trends for 2027 appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/the-human-ai-era-is-here-whats-next-6-enterprise-transformation-trends-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=the-human-ai-era-is-here-whats-next-6-enterprise-transformation-trends-for-2027",
@@ -338,32 +368,6 @@
       "vendors": [
         "Workday"
       ]
-    },
-    {
-      "title": "SaaStr Launches AI-Powered Executive Matching Service ‘Connect’ to Bypass Traditional Recruiting Fees",
-      "summary": "B2B software community and events giant SaaStr has officially entered the executive recruiting space with SaaStr AI Connect, an AI-driven talent-matching and networking platform built on top of its 250,000-member executive database. Announced by SaaStr founder and CEO Jason Lemkin on December 14, 2026, the tool is already generating more than 20,000 matches and introductions […] The post SaaStr Launches AI-Powered Executive Matching Service ‘Connect’ to Bypass Traditional Recruiting Fees appeare",
-      "url": "https://hrtechfeed.com/saastr-launches-ai-powered-executive-matching-service-connect-to-bypass-traditional-recruiting-fees/?utm_source=rss&utm_medium=rss&utm_campaign=saastr-launches-ai-powered-executive-matching-service-connect-to-bypass-traditional-recruiting-fees",
-      "published": "2026-12-16T14:13:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Chris Russell – Applicant Tracking Systems and AI in Recruiting",
-      "summary": "How could applicant tracking systems use AI to improve the hiring experience for candidates and employers? Host David Turetsky and recruiting technology expert Chris Russell discuss the pressures shaping recruiting, including a flood of applications, fraudulent submissions, identity verification, and the challenge of matching people with relevant roles. They The post Chris Russell – Applicant Tracking Systems and AI in Recruiting appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/chris-russell-applicant-tracking-systems-and-ai-in-recruiting/?utm_source=rss&utm_medium=rss&utm_campaign=chris-russell-applicant-tracking-systems-and-ai-in-recruiting",
-      "published": "2026-12-16T14:01:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
     }
   ]
 }
