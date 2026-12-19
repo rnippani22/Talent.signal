@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T05:14:18Z",
+  "generatedAt": "2026-12-19T12:09:11Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 12,
+  "itemCount": 13,
   "sources": [
     {
       "name": "HR Dive",
@@ -182,6 +182,19 @@
       "vendors": [
         "SAP"
       ]
+    },
+    {
+      "title": "Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy",
+      "summary": "In this episode of the RecTech Podcast, host Chris sits down with Joel Horsford, founder and CEO of RadEmploy—an AI-powered workforce platform built exclusively for the medical imaging industry. After spending 15 years on the frontlines as a licensed radiology technologist and head of operations, Joe experienced firsthand the severe staffing shortages and burnout plaguing […] The post Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy appeared first on HR Tech",
+      "url": "https://hrtechfeed.com/fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy",
+      "published": "2026-12-16T21:10:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
     }
   ]
 }
