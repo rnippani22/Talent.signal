@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T21:37:51Z",
-  "sourceCount": 2,
+  "generatedAt": "2026-12-21T05:41:42Z",
+  "sourceCount": 1,
   "sourceTotal": 2,
-  "itemCount": 13,
+  "itemCount": 2,
   "sources": [
     {
       "name": "HR Dive",
@@ -15,64 +15,13 @@
       "region": "Global"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "HR Tech Feed",
+      "reason": "<urlopen error timed out>"
+    }
+  ],
   "items": [
-    {
-      "title": "December doesn’t have to be a productivity drain – HR Executive",
-      "summary": "December doesn’t have to be a productivity drain HR Executive The post December doesn’t have to be a productivity drain – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/december-doesnt-have-to-be-a-productivity-drain-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=december-doesnt-have-to-be-a-productivity-drain-hr-executive",
-      "published": "2026-12-18T13:31:21Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive",
-      "summary": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders HR Executive The post White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive",
-      "published": "2026-12-18T12:15:51Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "Workday"
-      ]
-    },
-    {
-      "title": "The Free Pass on AI Just Expired",
-      "summary": "Happy Friday, Job Board Doctor friends! For about the last three years the operating manual for AI has been short. I write a lot about consequences of AI for job seekers and the impact on humans. This week the consequences landed somewhere a lot of the business world finds easier to notice: on companies. Sure, […] The post The Free Pass on AI Just Expired appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-free-pass-on-ai-just-expired/?utm_source=rss&utm_medium=rss&utm_campaign=the-free-pass-on-ai-just-expired",
-      "published": "2026-12-18T11:11:28Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
-      "summary": "Everyone knows the express checkout is faster. Until someone brings 47 items. The post SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision/?utm_source=rss&utm_medium=rss&utm_campaign=sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision",
-      "published": "2026-12-18T05:49:39Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
     {
       "title": "Employees worry leaders will give AI the credit for their work, survey finds",
       "summary": "If employees don’t know how their skills will be valued, organizations may not be ready for what’s next, a Perceptyx leader said.",
@@ -85,21 +34,6 @@
         "AI & automation"
       ],
       "vendors": []
-    },
-    {
-      "title": "The Human-AI Era Is Here. What’s Next? 6 Enterprise Transformation Trends for 2027",
-      "summary": "The post The Human-AI Era Is Here. What’s Next? 6 Enterprise Transformation Trends for 2027 appeared first on Avature. The post The Human-AI Era Is Here. What’s Next? 6 Enterprise Transformation Trends for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-human-ai-era-is-here-whats-next-6-enterprise-transformation-trends-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=the-human-ai-era-is-here-whats-next-6-enterprise-transformation-trends-for-2027",
-      "published": "2026-12-17T20:46:24Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": [
-        "Avature"
-      ]
     },
     {
       "title": "Is the holiday bonus disappearing?",
@@ -115,86 +49,6 @@
       "vendors": [
         "SAP"
       ]
-    },
-    {
-      "title": "Recruiting Shift – Top of Funnel: Where Recruitment Marketing Meets Sourcing",
-      "summary": "Most teams run recruitment marketing and direct sourcing as separate programs, with separate budgets, separate dashboards, and separate definitions of a good candidate. Candidates don’t see that split. Neither should your data. Session 2 of Recruiting Shift: Winning the Apply brings together Neil Costa, CEO and Founder of HireClix, and Andre Boulais, SVP of Revenue […] The post Recruiting Shift – Top of Funnel: Where Recruitment Marketing Meets Sourcing appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/recruiting-shift-top-of-funnel-where-recruitment-marketing-meets-sourcing/?utm_source=rss&utm_medium=rss&utm_campaign=recruiting-shift-top-of-funnel-where-recruitment-marketing-meets-sourcing",
-      "published": "2026-12-17T16:52:37Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI hiring governance is turning HR compliance into a design problem – HR Executive",
-      "summary": "AI hiring governance is turning HR compliance into a design problem HR Executive The post AI hiring governance is turning HR compliance into a design problem – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-hiring-governance-is-turning-hr-compliance-into-a-design-problem-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-hiring-governance-is-turning-hr-compliance-into-a-design-problem-hr-executive",
-      "published": "2026-12-17T13:36:17Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Kathi Enderes – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
-      "summary": "Kathi Enderes and David Turetsky discuss how HR teams are moving beyond simply adding AI to existing processes. They explore how organizations can redesign workflows around AI, focus on use cases that create business value, and rethink which steps, such as interviews or resumes for some frontline roles, may no The post Kathi Enderes – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/kathi-enderes-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=kathi-enderes-the-state-of-hr-technology-lessons-from-2026-and-predictions-for-2027",
-      "published": "2026-12-17T13:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI adoption is up, but the payoff is still hard to find – HR Executive",
-      "summary": "AI adoption is up, but the payoff is still hard to find HR Executive The post AI adoption is up, but the payoff is still hard to find – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-adoption-is-up-but-the-payoff-is-still-hard-to-find-hr-executive-2/?utm_source=rss&utm_medium=rss&utm_campaign=ai-adoption-is-up-but-the-payoff-is-still-hard-to-find-hr-executive-2",
-      "published": "2026-12-17T12:00:58Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US",
-      "summary": "We are excited to announce the 2H 2026 release updates for two SAP Best Practices solutions for the United States: SAP Best Practices for SAP SuccessFactors Employee Central Payroll, and SAP Best Practices for Payroll Control Center. Read on to discover the building blocks, key features, and business benefits included in this release. The post 2H 2026 Release of SAP Best Practices for Employee Central Payroll and Payroll Control Center for US appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-us/?utm_source=rss&utm_medium=rss&utm_campaign=2h-2026-release-of-sap-best-practices-for-employee-central-payroll-and-payroll-control-center-for-us",
-      "published": "2026-12-17T06:13:12Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "SAP"
-      ]
-    },
-    {
-      "title": "Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy",
-      "summary": "In this episode of the RecTech Podcast, host Chris sits down with Joel Horsford, founder and CEO of RadEmploy—an AI-powered workforce platform built exclusively for the medical imaging industry. After spending 15 years on the frontlines as a licensed radiology technologist and head of operations, Joe experienced firsthand the severe staffing shortages and burnout plaguing […] The post Fixing Healthcare’s Medical Imaging Shortage with AI | Joel Horsford, CEO of RadEmploy appeared first on HR Tech",
-      "url": "https://hrtechfeed.com/fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-healthcares-medical-imaging-shortage-with-ai-joel-horsford-ceo-of-rademploy",
-      "published": "2026-12-16T21:10:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
     }
   ]
 }
