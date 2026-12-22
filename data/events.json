@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:36:48Z",
+  "generatedAt": "2026-12-22T14:01:36Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -322,34 +322,6 @@
       ],
       "vendors": [
         "Workday"
-      ]
-    },
-    {
-      "title": "The Free Pass on AI Just Expired",
-      "summary": "Happy Friday, Job Board Doctor friends! For about the last three years the operating manual for AI has been short. I write a lot about consequences of AI for job seekers and the impact on humans. This week the consequences landed somewhere a lot of the business world finds easier to notice: on companies. Sure, […] The post The Free Pass on AI Just Expired appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-free-pass-on-ai-just-expired/?utm_source=rss&utm_medium=rss&utm_campaign=the-free-pass-on-ai-just-expired",
-      "published": "2026-12-18T11:11:28Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision",
-      "summary": "Everyone knows the express checkout is faster. Until someone brings 47 items. The post SAP HCM for SAP S/4HANA: When Simplification Items Change the Migration Decision appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision/?utm_source=rss&utm_medium=rss&utm_campaign=sap-hcm-for-sap-s-4hana-when-simplification-items-change-the-migration-decision",
-      "published": "2026-12-18T05:49:39Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Implementation"
-      ],
-      "vendors": [
-        "SAP"
       ]
     }
   ]
