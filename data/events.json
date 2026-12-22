@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:01:36Z",
+  "generatedAt": "2026-12-22T23:07:47Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,45 @@
   ],
   "coverage": [
     {
+      "title": "We Spend Months Buying HR Technology. How Much Time Do We Spend Planning for When It Doesn’t Work?",
+      "summary": "Ryan Leary | Co-Founder, WRKdefined I’ve got a question for anyone who’s been involved in buying HR technology. When was the last time you sat through a product demo and asked the salesperson to turn the thing off? We’ve got committees evaluating technology. We’ve got consultants helping us select it. We’ve got procurement negotiating the […] The post We Spend Months Buying HR Technology. How Much Time Do We Spend Planning for When It Doesn’t Work? appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/we-spend-months-buying-hr-technology-how-much-time-do-we-spend-planning-for-when-it-doesnt-work/?utm_source=rss&utm_medium=rss&utm_campaign=we-spend-months-buying-hr-technology-how-much-time-do-we-spend-planning-for-when-it-doesnt-work",
+      "published": "2026-12-22T19:38:32Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "When One Person Does the Work of 10, Who Covers the Holidays?",
+      "summary": "Think of the person on your team everyone goes to for AI help. Let’s call her Dana. Two years ago, Dana taught herself to automate the monthly customer report, and a three-day job shrank to an afternoon. When a colleague left and the company never filled his role, she absorbed his renewals forecasting too. By […] The post When One Person Does the Work of 10, Who Covers the Holidays? appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/when-one-person-does-the-work-of-10-who-covers-the-holidays/?utm_source=rss&utm_medium=rss&utm_campaign=when-one-person-does-the-work-of-10-who-covers-the-holidays",
+      "published": "2026-12-22T19:02:30Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "David Turetsky – Season 12 Recap",
+      "summary": "In this solo season finale, David Turetsky looks back on six years of the HR Data Labs Podcast and the themes that shaped Season 12. He reflects on the growing role of AI in HR technology, its potential to improve frontline workers’ access to HR support, and its use in The post David Turetsky – Season 12 Recap appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/david-turetsky-season-12-recap/?utm_source=rss&utm_medium=rss&utm_campaign=david-turetsky-season-12-recap",
+      "published": "2026-12-22T13:00:00Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
       "title": "What AI agents could change for job boards in 2027",
       "summary": "Happy Tuesday, Job Board Doctor friends! Today we continue our Thought Leadership Series with Martin Lenz, CEO of Jobiqo, looking ahead to what AI agents could change for job boards in 2027. He ends with three questions worth taking into your next leadership meeting. See you Friday! JS- Would we give an AI agent permission […] The post What AI agents could change for job boards in 2027 appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/what-ai-agents-could-change-for-job-boards-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=what-ai-agents-could-change-for-job-boards-in-2027",
@@ -282,47 +321,6 @@
         "AI & automation"
       ],
       "vendors": []
-    },
-    {
-      "title": "Valoir: HR risks losing its influence on AI strategy – HR Executive",
-      "summary": "Valoir: HR risks losing its influence on AI strategy HR Executive The post Valoir: HR risks losing its influence on AI strategy – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/valoir-hr-risks-losing-its-influence-on-ai-strategy-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=valoir-hr-risks-losing-its-influence-on-ai-strategy-hr-executive",
-      "published": "2026-12-21T12:00:54Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "December doesn’t have to be a productivity drain – HR Executive",
-      "summary": "December doesn’t have to be a productivity drain HR Executive The post December doesn’t have to be a productivity drain – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/december-doesnt-have-to-be-a-productivity-drain-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=december-doesnt-have-to-be-a-productivity-drain-hr-executive",
-      "published": "2026-12-18T13:31:21Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive",
-      "summary": "White House launches AI workforce hub with Workday, LinkedIn, HR leaders HR Executive The post White House launches AI workforce hub with Workday, LinkedIn, HR leaders – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=white-house-launches-ai-workforce-hub-with-workday-linkedin-hr-leaders-hr-executive",
-      "published": "2026-12-18T12:15:51Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Product releases"
-      ],
-      "vendors": [
-        "Workday"
-      ]
     }
   ]
 }
