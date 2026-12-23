@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:50:00Z",
+  "generatedAt": "2026-12-23T22:57:04Z",
   "sourceCount": 2,
   "sourceTotal": 2,
   "itemCount": 11,
@@ -17,6 +17,47 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Stitch Fix, OneTrust bring on new CPOs in December",
+      "summary": "As in recent months, artificial intelligence-related companies led in HR pro hiring.",
+      "url": "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/",
+      "published": "2026-12-23T17:34:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
+    {
+      "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+      "summary": "Deel, Josh Bersin Co., Jobs for the Future, Rippling and Workday also agreed to join the data-driven collective.",
+      "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+      "published": "2026-12-23T15:40:00Z",
+      "source": "HR Dive",
+      "sourceHome": "https://www.hrdive.com/",
+      "region": "US",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": [
+        "Workday"
+      ]
+    },
+    {
+      "title": "The Top 10 Talent Acquisition Trends To Watch in 2027, Part 2: The Future of Recruiting and Hiring",
+      "summary": "The 2027 workforce will be shaped by Hispanic labor-force growth, cross-border hiring, and persistent skills shortages. HR technology faces consolidation, shutdowns, and tougher vendor scrutiny. Candidate fraud and AI-generated applications will elevate cybersecurity’s role in hiring. Recruiters may return in more strategic, analytical roles, while AI gradually becomes routine infrastructure rather than marketing hype. The post The Top 10 Talent Acquisition Trends To Watch in 2027, Part 2: The F",
+      "url": "https://hrtechfeed.com/the-top-10-talent-acquisition-trends-to-watch-in-2027-part-2-the-future-of-recruiting-and-hiring/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-10-talent-acquisition-trends-to-watch-in-2027-part-2-the-future-of-recruiting-and-hiring",
+      "published": "2026-12-23T15:23:41Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
     {
       "title": "Are HR tech vendors training AI on client data? 89% don’t say – HR Executive",
       "summary": "Are HR tech vendors training AI on client data? 89% don’t say HR Executive The post Are HR tech vendors training AI on client data? 89% don’t say – HR Executive appeared first on HR Tech Feed .",
@@ -122,45 +163,6 @@
       "vendors": [
         "iCIMS"
       ]
-    },
-    {
-      "title": "ADP Expands Global Hiring Capabilities in ADP Workforce Now® Through Strategic Partnership with Remote™",
-      "summary": "The post ADP Expands Global Hiring Capabilities in ADP Workforce Now® Through Strategic Partnership with Remote™ appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/adp-expands-global-hiring-capabilities-in-adp-workforce-now-through-strategic-partnership-with-remote/?utm_source=rss&utm_medium=rss&utm_campaign=adp-expands-global-hiring-capabilities-in-adp-workforce-now-through-strategic-partnership-with-remote",
-      "published": "2026-12-21T14:00:00Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "Upwork to Present at the 29th Annual Needham Conference",
-      "summary": "PALO ALTO, Calif., Dec. 21, 2026 (GLOBE NEWSWIRE) — Upwork Inc. (Nasdaq: UPWK), the world’s human and AI-powered work marketplace, today announced that Chief Financial Officer (effective January 1, 2027) Peter Sanborn will participate in a fireside chat at the 29th Annual Needham Growth Conference The post Upwork to Present at the 29th Annual Needham Conference appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/upwork-to-present-at-the-29th-annual-needham-conference/?utm_source=rss&utm_medium=rss&utm_campaign=upwork-to-present-at-the-29th-annual-needham-conference",
-      "published": "2026-12-21T13:30:29Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "AI: The death of institutional knowledge? – HR Executive",
-      "summary": "AI: The death of institutional knowledge? HR Executive The post AI: The death of institutional knowledge? – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/ai-the-death-of-institutional-knowledge-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=ai-the-death-of-institutional-knowledge-hr-executive",
-      "published": "2026-12-21T13:26:08Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "AI & automation"
-      ],
-      "vendors": []
     }
   ]
 }
