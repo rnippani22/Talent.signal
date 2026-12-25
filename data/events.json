@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:00:11Z",
+  "generatedAt": "2026-12-25T13:47:42Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,21 @@
   ],
   "coverage": [
     {
+      "title": "The Top ATS Systems of 2026: Workday Leads on Postings, Payroll Suites Lead on Employers",
+      "summary": "Analysis provided by Aspen Tech Labs | December 25, 2026 Happy Friday, Job Board Doctor friends, and happy holidays to everyone celebrating! If the presents are open and you’re ready for a break from the family, Aspen Tech Labs has some fresh data for you: which ATSes sit behind U.S. job postings, and which ones […] The post The Top ATS Systems of 2026: Workday Leads on Postings, Payroll Suites Lead on Employers appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/the-top-ats-systems-of-2026-workday-leads-on-postings-payroll-suites-lead-on-employers/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-ats-systems-of-2026-workday-leads-on-postings-payroll-suites-lead-on-employers",
+      "published": "2026-12-25T04:28:45Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Talent acquisition"
+      ],
+      "vendors": [
+        "Workday"
+      ]
+    },
+    {
       "title": "HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive",
       "summary": "HR Tech 2019: How to use machine learning to reduce recruiting bias HR Executive The post HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive",
@@ -319,21 +334,6 @@
         "Compliance"
       ],
       "vendors": []
-    },
-    {
-      "title": "HR Tech Bytes: IntervuToday, ADP, Payslip",
-      "summary": "Recent public notices from employers about an iCIMS service disruption have highlighted an important question for talent acquisition leaders: how can employers keep candidate conversations moving when their usual application system is unavailable? On December 18, Princeton University reported an outage affecting its staff hiring system, and FullBloom reported that its iCIMS and career site […] The post HR Tech Bytes: IntervuToday, ADP, Payslip appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/hr-tech-bytes-intervutoday-adp-payslip/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-bytes-intervutoday-adp-payslip",
-      "published": "2026-12-21T14:52:02Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": [
-        "iCIMS"
-      ]
     }
   ]
 }
