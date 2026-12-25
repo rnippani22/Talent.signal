@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T22:55:46Z",
+  "generatedAt": "2026-12-25T06:00:11Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 11,
+  "itemCount": 12,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,19 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive",
+      "summary": "HR Tech 2019: How to use machine learning to reduce recruiting bias HR Executive The post HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive",
+      "published": "2026-12-24T12:03:11Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
+    },
     {
       "title": "Stitch Fix, OneTrust bring on new CPOs in December",
       "summary": "As in recent months, artificial intelligence-related companies led in HR pro hiring.",
