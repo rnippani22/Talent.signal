@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:18:15Z",
+  "generatedAt": "2026-12-27T22:16:52Z",
   "sourceCount": 2,
   "sourceTotal": 2,
   "itemCount": 12,
@@ -17,6 +17,19 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Anthropic’s Productivity Model Tested: The 43,000 Agents Need Managers",
+      "summary": "Anthropic reports more than $6.6 million of trailing-twelve-month revenue per employee, based on roughly 5,300 employees at September 30, 2026. That is an extraordinary number (Google is $2.3M per employee, Microsoft $1.5M, Salesforce $540k), so it begs the question: is this a whole new type of business? At first glance this is any CEO’s … […] The post Anthropic’s Productivity Model Tested: The 43,000 Agents Need Managers appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/anthropics-productivity-model-tested-the-43000-agents-need-managers/?utm_source=rss&utm_medium=rss&utm_campaign=anthropics-productivity-model-tested-the-43000-agents-need-managers",
+      "published": "2026-12-27T17:52:52Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Market moves"
+      ],
+      "vendors": []
+    },
     {
       "title": "The Top ATS Systems of 2026: Workday Leads on Postings, Payroll Suites Lead on Employers",
       "summary": "Analysis provided by Aspen Tech Labs | December 25, 2026 Happy Friday, Job Board Doctor friends, and happy holidays to everyone celebrating! If the presents are open and you’re ready for a break from the family, Aspen Tech Labs has some fresh data for you: which ATSes sit behind U.S. job postings, and which ones […] The post The Top ATS Systems of 2026: Workday Leads on Postings, Payroll Suites Lead on Employers appeared first on HR Tech Feed .",
@@ -161,19 +174,6 @@
       "region": "Global",
       "categories": [
         "AI & automation"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "1H 2027 Compliance Updates for Onboarding",
-      "summary": "This article contains the list of expected Compliance-related updates for Onboarding. This blog is intended to be the “advance” notification for customers and partner implementers, so they are aware of the upcoming Compliance changes to our applications. We will endeavor to update this blog frequently as changes come in during the final weeks of 2026 […] The post 1H 2027 Compliance Updates for Onboarding appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/1h-2027-compliance-updates-for-onboarding/?utm_source=rss&utm_medium=rss&utm_campaign=1h-2027-compliance-updates-for-onboarding",
-      "published": "2026-12-21T15:40:23Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Compliance"
       ],
       "vendors": []
     }
