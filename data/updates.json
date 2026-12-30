@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T06:28:58Z",
+  "generatedAt": "2026-12-30T19:32:53Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 12,
+  "itemCount": 10,
   "sources": [
     {
       "name": "HR Dive",
@@ -17,6 +17,34 @@
   ],
   "errors": [],
   "items": [
+    {
+      "title": "Agentic AI in HR: Who owns the capacity we gain?",
+      "summary": "What happens to the capacity we gain through agentic AI in HR?Using recent Destatis figures and the Performance Preparation Agent in SAP SuccessFactors, I explore how organizations can translate AI adoption into measurable outcomes. The article includes a practical example based on SAP’s published estimates and an Excel calculator that customers can use to assess […] The post Agentic AI in HR: Who owns the capacity we gain? appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/agentic-ai-in-hr-who-owns-the-capacity-we-gain/?utm_source=rss&utm_medium=rss&utm_campaign=agentic-ai-in-hr-who-owns-the-capacity-we-gain",
+      "published": "2026-12-30T13:14:05Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
+      "title": "Best AI Recruitment Agents Compared for 2026 | RChilli",
+      "summary": "Picture a requisition that opens on Monday and collects hundreds of applications by Wednesday. If you lead talent acquisition, you know the squeeze. Finding the right candidate depends on how fast your tools can read, rank and route resumes before strong people accept another offer. The post Best AI Recruitment Agents Compared for 2026 | RChilli appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/best-ai-recruitment-agents-compared-for-2026-rchilli/?utm_source=rss&utm_medium=rss&utm_campaign=best-ai-recruitment-agents-compared-for-2026-rchilli",
+      "published": "2026-12-30T08:12:11Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": []
+    },
     {
       "title": "Joe Korngiebel – The State of HR Technology: Lessons from 2026 and Predictions for 2027",
       "summary": "At the HR Technology Conference, host David Turetsky talks with Joe Korngiebel of Eightfold about the growing push to bring AI into HR. They explore why AI adoption should start with people and the outcomes organizations need—not with technology for its own sake. A central challenge is that generative The post Joe Korngiebel – The State of HR Technology: Lessons from 2026 and Predictions for 2027 appeared first on HR Tech Feed .",
@@ -104,34 +132,6 @@
       "vendors": []
     },
     {
-      "title": "The Top ATS Systems of 2026: Workday Leads on Postings, Payroll Suites Lead on Employers",
-      "summary": "Analysis provided by Aspen Tech Labs | December 25, 2026 Happy Friday, Job Board Doctor friends, and happy holidays to everyone celebrating! If the presents are open and you’re ready for a break from the family, Aspen Tech Labs has some fresh data for you: which ATSes sit behind U.S. job postings, and which ones […] The post The Top ATS Systems of 2026: Workday Leads on Postings, Payroll Suites Lead on Employers appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/the-top-ats-systems-of-2026-workday-leads-on-postings-payroll-suites-lead-on-employers/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-ats-systems-of-2026-workday-leads-on-postings-payroll-suites-lead-on-employers",
-      "published": "2026-12-25T04:28:45Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Talent acquisition"
-      ],
-      "vendors": [
-        "Workday"
-      ]
-    },
-    {
-      "title": "HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive",
-      "summary": "HR Tech 2019: How to use machine learning to reduce recruiting bias HR Executive The post HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive",
-      "published": "2026-12-24T12:03:11Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Compliance"
-      ],
-      "vendors": []
-    },
-    {
       "title": "Stitch Fix, OneTrust bring on new CPOs in December",
       "summary": "As in recent months, artificial intelligence-related companies led in HR pro hiring.",
       "url": "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/",
@@ -158,32 +158,6 @@
       "vendors": [
         "Workday"
       ]
-    },
-    {
-      "title": "The Top 10 Talent Acquisition Trends To Watch in 2027, Part 2: The Future of Recruiting and Hiring",
-      "summary": "The 2027 workforce will be shaped by Hispanic labor-force growth, cross-border hiring, and persistent skills shortages. HR technology faces consolidation, shutdowns, and tougher vendor scrutiny. Candidate fraud and AI-generated applications will elevate cybersecurity’s role in hiring. Recruiters may return in more strategic, analytical roles, while AI gradually becomes routine infrastructure rather than marketing hype. The post The Top 10 Talent Acquisition Trends To Watch in 2027, Part 2: The F",
-      "url": "https://hrtechfeed.com/the-top-10-talent-acquisition-trends-to-watch-in-2027-part-2-the-future-of-recruiting-and-hiring/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-10-talent-acquisition-trends-to-watch-in-2027-part-2-the-future-of-recruiting-and-hiring",
-      "published": "2026-12-23T15:23:41Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
-    },
-    {
-      "title": "We Spend Months Buying HR Technology. How Much Time Do We Spend Planning for When It Doesn’t Work?",
-      "summary": "Ryan Leary | Co-Founder, WRKdefined I’ve got a question for anyone who’s been involved in buying HR technology. When was the last time you sat through a product demo and asked the salesperson to turn the thing off? We’ve got committees evaluating technology. We’ve got consultants helping us select it. We’ve got procurement negotiating the […] The post We Spend Months Buying HR Technology. How Much Time Do We Spend Planning for When It Doesn’t Work? appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/we-spend-months-buying-hr-technology-how-much-time-do-we-spend-planning-for-when-it-doesnt-work/?utm_source=rss&utm_medium=rss&utm_campaign=we-spend-months-buying-hr-technology-how-much-time-do-we-spend-planning-for-when-it-doesnt-work",
-      "published": "2026-12-22T19:38:32Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
     }
   ]
 }
