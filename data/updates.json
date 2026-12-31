@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T19:32:53Z",
+  "generatedAt": "2026-12-31T06:22:59Z",
   "sourceCount": 2,
   "sourceTotal": 2,
-  "itemCount": 10,
+  "itemCount": 11,
   "sources": [
     {
       "name": "HR Dive",
@@ -31,6 +31,19 @@
       "vendors": [
         "SAP"
       ]
+    },
+    {
+      "title": "HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive",
+      "summary": "HR Tech 2019: How to use machine learning to reduce recruiting bias HR Executive The post HR Tech 2019: How to use machine learning to reduce recruiting bias – HR Executive appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive/?utm_source=rss&utm_medium=rss&utm_campaign=hr-tech-2019-how-to-use-machine-learning-to-reduce-recruiting-bias-hr-executive",
+      "published": "2026-12-30T11:47:56Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "Compliance"
+      ],
+      "vendors": []
     },
     {
       "title": "Best AI Recruitment Agents Compared for 2026 | RChilli",
