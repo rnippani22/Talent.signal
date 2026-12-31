@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:22:59Z",
+  "generatedAt": "2026-12-31T19:51:41Z",
   "sourceCount": 3,
   "sourcesChecked": 0,
   "upcoming": [
@@ -204,6 +204,21 @@
   ],
   "coverage": [
     {
+      "title": "All in on AI: lessons learned from 2026, and what it means for HR",
+      "summary": "In 2026, “All in on AI” changed what our SAP HCM customers ask us, and also how we work ourselves. In this blog, I share what my team learned, and four questions you should be able to answer before you activate AI agents in HR. The post All in on AI: lessons learned from 2026, and what it means for HR appeared first on HR Tech Feed .",
+      "url": "https://hrtechfeed.com/all-in-on-ai-lessons-learned-from-2026-and-what-it-means-for-hr/?utm_source=rss&utm_medium=rss&utm_campaign=all-in-on-ai-lessons-learned-from-2026-and-what-it-means-for-hr",
+      "published": "2026-12-31T14:23:35Z",
+      "source": "HR Tech Feed",
+      "sourceHome": "https://hrtechfeed.com/",
+      "region": "Global",
+      "categories": [
+        "AI & automation"
+      ],
+      "vendors": [
+        "SAP"
+      ]
+    },
+    {
       "title": "Agentic AI in HR: Who owns the capacity we gain?",
       "summary": "What happens to the capacity we gain through agentic AI in HR?Using recent Destatis figures and the Performance Preparation Agent in SAP SuccessFactors, I explore how organizations can translate AI adoption into measurable outcomes. The article includes a practical example based on SAP’s published estimates and an Excel calculator that customers can use to assess […] The post Agentic AI in HR: Who owns the capacity we gain? appeared first on HR Tech Feed .",
       "url": "https://hrtechfeed.com/agentic-ai-in-hr-who-owns-the-capacity-we-gain/?utm_source=rss&utm_medium=rss&utm_campaign=agentic-ai-in-hr-who-owns-the-capacity-we-gain",
@@ -316,19 +331,6 @@
       "vendors": [
         "Oracle"
       ]
-    },
-    {
-      "title": "Anthropic’s Productivity Model Tested: The 43,000 Agents Need Managers",
-      "summary": "Anthropic reports more than $6.6 million of trailing-twelve-month revenue per employee, based on roughly 5,300 employees at September 30, 2026. That is an extraordinary number (Google is $2.3M per employee, Microsoft $1.5M, Salesforce $540k), so it begs the question: is this a whole new type of business? At first glance this is any CEO’s … […] The post Anthropic’s Productivity Model Tested: The 43,000 Agents Need Managers appeared first on HR Tech Feed .",
-      "url": "https://hrtechfeed.com/anthropics-productivity-model-tested-the-43000-agents-need-managers/?utm_source=rss&utm_medium=rss&utm_campaign=anthropics-productivity-model-tested-the-43000-agents-need-managers",
-      "published": "2026-12-27T17:52:52Z",
-      "source": "HR Tech Feed",
-      "sourceHome": "https://hrtechfeed.com/",
-      "region": "Global",
-      "categories": [
-        "Market moves"
-      ],
-      "vendors": []
     }
   ]
 }
